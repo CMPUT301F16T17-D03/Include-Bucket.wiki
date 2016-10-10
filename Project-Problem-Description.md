@@ -42,7 +42,8 @@ As a rider, I want to confirm a driver's acceptance. This allows us to choose fr
 
 _US 02.01.01_
 As a rider or driver, I want to see the status of a request that I am involved in
-User profile
+
+**User profile**
 
 _US 03.01.01_
 As a user, I want a profile with a unique username and my contact information.
@@ -169,7 +170,7 @@ Notes:
 Open Issues:
 
 
-US 01.03.01
+_US 01.03.01_
 
 Title: NotifyRequestAccepted
 
@@ -202,86 +203,347 @@ Notes:
 Open Issues:
 
 
-US 01.04.01
+_US 01.04.01_
 
 Title: CancelRequest
+
 Actor(s): Rider
+
 Goal: Rider cancels request
+
 Trigger: Rider selects cancel option
+
 Precondition: Rider has a request
+
 Postcondition: Request is cancelled
+
 Basic Flow:
+
 Exceptions:
+
 Qualities:
+
 Constraints:
+
 Includes:
+
 Extends:
+
 Related Artifacts:
+
 Notes:
+
 Open Issues:
 
-US 01.05.01
+
+_US 01.05.01_
 
 Title: ContactDriver
+
 Actor(s): Rider
+
 Goal: Rider can phone or email driver who accepted request
+
 Trigger: Driver accepts request
+
 Precondition: There is a request and a driver accepted it
+
 Postcondition: Rider contacts driver
+
 Basic Flow:
+
 Exceptions:
+
 Qualities:
+
 Constraints:
+
 Includes:
+
 Extends:
+
 Related Artifacts:
+
 Notes:
+
 Open Issues:
 
 
-US 01.06.01
-As a rider, I want an estimate of a fair fare to offer to drivers.
-Title: 
-Actor(s): 
-Goal: 
-Trigger: 
-Precondition: 
-Postcondition: 
+
+_US 01.06.01_
+
+Title: GetFairEstimate
+
+Actor(s): Rider
+
+Goal: Get a fair estimate to offer driver
+
+Trigger: Rider selects get fair estimate option
+
+Precondition: Rider expresses interest in requesting a ride
+
+Postcondition: Rider knows a fair estimate for a fare
+
 Basic Flow:
+
 Exceptions:
+
 Qualities:
+
 Constraints:
+
 Includes:
+
 Extends:
+
 Related Artifacts:
+
 Notes:
+
 Open Issues:
 
-US 01.07.01
-As a rider, I want to confirm the completion of a request and enable payment.
 
-US 01.08.01
-As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
+_US 01.07.01_
+
+Title: ConfirmRequestComplete
+
+Actor(s): Rider
+
+Goal: Confirm request is completed and enable payment.
+
+Trigger: Rider selects request completed option
+
+Precondition: Request is conpleted
+
+Postcondition: Payment is enabled and request is completed
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
+_US 01.08.01_
+
+Title: ConfirmAcceptance
+
+Actor(s): Rider
+
+Goal: Rider confirm's driver's acceptance
+
+Trigger: Rider selects accept option on the specific driver's acceptance.
+
+Precondition: A request exists
+
+Postcondition: Request is accepted and other acceptances are gone.
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
 
 **Status**
 
-US 02.01.01
-As a rider or driver, I want to see the status of a request that I am involved in
-User profile
+_US 02.01.01_
 
-US 03.01.01
-As a user, I want a profile with a unique username and my contact information.
+Title: SeeStatus
 
-US 03.02.01
-As a user, I want to edit the contact information in my profile.
+Actor(s): Rider, Driver
 
-US 03.03.01
-As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+Goal: See status of request
+
+Trigger: Rider or driver selects see status option
+
+Precondition: A request exists that the actor is involved in
+
+Postcondition: The actor sees the request
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
+**User profile**
+
+_US 03.01.01_
+
+Title: MakeProfile
+
+Actor(s): User
+
+Goal: Make a profile with a unique username and contact info
+
+Trigger: User selects make profile option
+
+Precondition: User opens app
+
+Postcondition: User has a profile with a unique username and contact info
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
+
+_US 03.02.01_
+
+Title: EditContactInfo
+
+Actor(s): User
+
+Goal: Edit the contact info in profile
+
+Trigger: User selects edit option
+
+Precondition: User has a profile
+
+Postcondition: User has edited contact info
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
+
+_US 03.03.01_
+
+Title: ShowContactInfo
+
+Actor(s): User
+
+Goal: View another user's contact info
+
+Trigger: User selects view info option
+
+Precondition: User is presented with username
+
+Postcondition: User sees contact info associated with the username
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
 
 **Searching**
 
 US 04.01.01
 As a driver, I want to browse and search for open requests by geo-location.
+Title: BrowseAndSearchOpenRequests
+
+Actor(s):Driver
+
+Goal: Browse and search open requests by geo-location
+
+Trigger: Driver selects view open requests option
+
+Precondition: Driver knows geo-location
+
+Postcondition: Driver sees open requests by geo-location
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
 
 US 04.02.01
 As a driver, I want to browse and search for open requests by keyword.
