@@ -8,7 +8,7 @@ Needs in (Partial) User Story Form
 User needs are expressed in the form of partial user stories:
 As a <role>, I want <goal>.
 These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.
-Requests
+**Requests**
 US 01.01.01
 As a rider, I want to request rides between two locations.
 
@@ -34,7 +34,7 @@ As a rider, I want to confirm the completion of a request and enable payment.
 US 01.08.01
 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
 
-Status
+**Status**
 US 02.01.01
 As a rider or driver, I want to see the status of a request that I am involved in
 User profile
@@ -48,14 +48,14 @@ As a user, I want to edit the contact information in my profile.
 US 03.03.01
 As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
-Searching
+**Searching**
 US 04.01.01
 As a driver, I want to browse and search for open requests by geo-location.
 
 US 04.02.01
 As a driver, I want to browse and search for open requests by keyword.
 
-Accepting
+**Accepting**
 US 05.01.01
 As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
 
@@ -69,7 +69,7 @@ US 05.04.01
 As a driver, I want to be notified if my ride offer was accepted.
 
 
-Offline behavior
+**Offline behavior**
 US 08.01.01
 As an driver, I want to see requests that I already accepted while offline.
 
@@ -83,7 +83,7 @@ US 08.04.01
 As a driver, I want to accept requests that will be sent once I get connectivity again.
 
 
-Location
+**Location**
 
 US 10.01.01
 As a rider, I want to specify a start and end geo locations on a map for a request.
