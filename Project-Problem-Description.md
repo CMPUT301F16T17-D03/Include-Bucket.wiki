@@ -9,6 +9,8 @@ User needs are expressed in the form of partial user stories:
 As a <role>, I want <goal>.
 These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.
 
+# _**User Stories**_
+
 **Requests**
 
 US 01.01.01
@@ -97,4 +99,4 @@ As a rider, I want to specify a start and end geo locations on a map for a reque
 US 10.02.01 (added 2016-02-29)
 As a driver, I want to view start and end geo locations on a map for a request.
 
-Last modified: Thursday, 1 September 2016, 10:15 PM
+# _**Use Cases**_
