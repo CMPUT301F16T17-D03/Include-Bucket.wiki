@@ -103,60 +103,104 @@ As a driver, I want to view start and end geo locations on a map for a request.
 
 **Requests**
 
-UC 01.01.01
+_UC 01.01.01_
 
 Title: RequestRide
+
 Actor(s): Rider
+
 Goal: Request a ride between two locations.
+
 Trigger: Rider chooses request option
+
 Precondition: App open.
+
 Postcondition: Rider has requested a ride.
+
 Basic Flow:
+
 Exceptions:
+
 Qualities:
+
 Constraints:
+
 Includes:
+
 Extends:
+
 Related Artifacts:
+
 Notes:
+
 Open Issues:
 
 
-UC 01.02.01
+_UC 01.02.01_
 
 Title: SeeCurrentRequests
+
 Actor(s): Rider
+
 Goal: View current requests
+
 Trigger: Rider selects view current requests option.
+
 Precondition: Rider has at least one request
+
 Postcondition: Rider has viewed the requests
+
 Basic Flow:
+
 Exceptions:
+
 Qualities:
+
 Constraints:
+
 Includes:
+
 Extends:
+
 Related Artifacts:
+
 Notes:
+
 Open Issues:
+
 
 US 01.03.01
 
 Title: NotifyRequestAccepted
+
 Actor(s): Rider
+
 Goal: Rider is notified if request is accepted
+
 Trigger: Request is accepted
+
 Precondition: Rider has a request
+
 Postcondition: Rider has been notified that request was accepted
+
 Basic Flow:
+
 Exceptions:
+
 Qualities:
+
 Constraints:
+
 Includes:
+
 Extends:
+
 Related Artifacts:
+
 Notes:
+
 Open Issues:
+
 
 US 01.04.01
 
