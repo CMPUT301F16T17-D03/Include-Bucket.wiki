@@ -11,7 +11,7 @@ These descriptions may change to correct omissions and clarify noticed issues. N
 
 # **User Stories**
 
-# Requests
+## Requests
 
 **_US 01.01.01_**
 As a rider, I want to request rides between two locations.
@@ -38,12 +38,12 @@ As a rider, I want to confirm the completion of a request and enable payment.
 **_US 01.08.01_**
 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
 
-# Status
+## Status
 
 **_US 02.01.01_**
 As a rider or driver, I want to see the status of a request that I am involved in
 
-# User profile
+## User profile
 
 **_US 03.01.01_**
 As a user, I want a profile with a unique username and my contact information.
@@ -54,7 +54,7 @@ As a user, I want to edit the contact information in my profile.
 **_US 03.03.01_**
 As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
-# Searching
+## Searching
 
 **_US 04.01.01_**
 As a driver, I want to browse and search for open requests by geo-location.
@@ -62,7 +62,7 @@ As a driver, I want to browse and search for open requests by geo-location.
 **_US 04.02.01_**
 As a driver, I want to browse and search for open requests by keyword.
 
-# Accepting
+## Accepting
 
 **_US 05.01.01_**
 As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
@@ -77,7 +77,7 @@ As a driver, I want to see if my acceptance was accepted.
 As a driver, I want to be notified if my ride offer was accepted.
 
 
-# Offline behavior
+## Offline behavior
 
 **_US 08.01.01_**
 As an driver, I want to see requests that I already accepted while offline.
@@ -92,7 +92,7 @@ _US 08.04.01_
 As a driver, I want to accept requests that will be sent once I get connectivity again.
 
 
-# Location
+## Location
 
 **_US 10.01.01_**
 As a rider, I want to specify a start and end geo locations on a map for a request.
@@ -102,7 +102,7 @@ As a driver, I want to view start and end geo locations on a map for a request.
 
 # _**Use Cases**_
 
-# Requests
+## Requests
 
 **_UC 01.01.01_**
 
@@ -370,7 +370,7 @@ Open Issues:
 
 
 
-# Status
+## Status
 
 **_US 02.01.01_**
 
@@ -405,7 +405,7 @@ Notes:
 Open Issues:
 
 
-# User profile
+## User profile
 
 **_US 03.01.01_**
 
@@ -509,7 +509,7 @@ Open Issues:
 
 
 
-# Searching
+## Searching
 
 **_US 04.01.01_**
 
@@ -579,7 +579,7 @@ Open Issues:
 
 
 
-# Accepting
+## Accepting
 
 **_US 05.01.01_** THIS COULD PROBABLY BE TWO
 
@@ -718,7 +718,7 @@ Open Issues:
 
 
 
-# Offline behavior
+## Offline behavior
 
 **_US 08.01.01_**
 
@@ -857,7 +857,7 @@ Open Issues:
 
 
 
-# Location
+## Location
 
 **_US 10.01.01_**
 
