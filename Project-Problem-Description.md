@@ -511,8 +511,8 @@ Open Issues:
 
 **Searching**
 
-US 04.01.01
-As a driver, I want to browse and search for open requests by geo-location.
+_US 04.01.01_
+
 Title: BrowseAndSearchOpenRequests
 
 Actor(s):Driver
@@ -545,43 +545,384 @@ Open Issues:
 
 
 
-US 04.02.01
-As a driver, I want to browse and search for open requests by keyword.
+_US 04.02.01_
+
+Title: BrowseAndSearchByKeyword
+
+Actor(s): Driver
+
+Goal: Browse and search by keyword
+
+Trigger: Driver selects browse and search by keyword option.
+
+Precondition: Driver knows keyword
+
+Postcondition: Driver sees open requests by geo-loaction
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
 
 **Accepting**
 
-US 05.01.01
-As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
+_US 05.01.01_ THIS COULD PROBABLY BE TWO
 
-US 05.02.01
-As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.
+Title: AcceptRequestandPayment
 
-US 05.03.01
-As a driver, I want to see if my acceptance was accepted.
+Actor(s): Driver
 
-US 05.04.01
-As a driver, I want to be notified if my ride offer was accepted.
+Goal: Driver accpets request and gets payment on completion
+
+Trigger: Driver selects accept request option
+
+Precondition: Driver agrees with request
+
+Postcondition: Driver accepts request and recieves payment on completion.
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
+
+_US 05.02.01_
+
+Title: ViewAccepted
+
+Actor(s): Driver
+
+Goal: Driver views request that are accepted
+
+Trigger: Driver selects view accepted requests option
+
+Precondition: Driver has accepted at least one request
+
+Postcondition: Driver sees requests that are pending
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
+
+_US 05.03.01_
+
+Title:  AcceptanceAccepted
+
+Actor(s): Driver
+
+Goal: Driver sees if accepted request was accepted by rider
+
+Trigger: Driver selects view status of acceptance option
+
+Precondition: Driver has accepted a request
+
+Postcondition: Driver sees status of acceptance
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
+
+_US 05.04.01_
+
+Title: NotifyAcceptance
+
+Actor(s): Driver
+
+Goal: Driver is notified if ride offer is accepted
+
+Trigger: Rider accepts offer
+
+Precondition: Driver has offered a ride
+
+Postcondition: Driver is notified that rider has accepted offer
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
 
 
 **Offline behavior**
 
-US 08.01.01
-As an driver, I want to see requests that I already accepted while offline.
+_US 08.01.01_
 
-US 08.02.01
-As a rider, I want to see requests that I have made while offline.
+Title: SeeAcceptedRequestsOffline
 
-US 08.03.01
-As a rider, I want to make requests that will be sent once I get connectivity again.
+Actor(s): Driver
 
-US 08.04.01
-As a driver, I want to accept requests that will be sent once I get connectivity again.
+Goal: Driver sees accepted requests while offline
+
+Trigger: Driver is offline and sees accepted requests
+
+Precondition: Driver has accepted at least one request and is offline
+
+Postcondition: Driver sees accepted requests while offine
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
+
+_US 08.02.01_
+
+Title: SeeRequestsOffline
+
+Actor(s): Rider
+
+Goal: Rider sees requests while offline
+
+Trigger: Rider is offline and selects view requests
+
+Precondition: Rider has made a request
+
+Postcondition: Rider sees requests while offline
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
+
+_US 08.03.01_
+
+Title: MakeRequestOffline
+
+Actor(s): Rider
+
+Goal: Rider makes request that will be sent once online
+
+Trigger: Rider is offline and makes a request
+
+Precondition: Rider wants to make a request
+
+Postcondition: Rider's request will be sent once they are online
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
+
+_US 08.04.01_
+
+Title: AcceptRequestOffline
+
+Actor(s):Driver
+
+Goal: Driver sends acceptance of request once online
+
+Trigger: Driver is offline and selects send acceptance option
+
+Precondition: Driver wants to accept request
+
+Postcondition: Driver's request is sent once online
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
 
 
 **Location**
 
-US 10.01.01
-As a rider, I want to specify a start and end geo locations on a map for a request.
+_US 10.01.01_
 
-US 10.02.01 (added 2016-02-29)
-As a driver, I want to view start and end geo locations on a map for a request.
+Title: SpecifyStartAndEnd
+
+Actor(s): Rider
+
+Goal: Specify start and end location of request
+
+Trigger: Rider selects specify start and end locations option
+
+Precondition: Rider knows start and end geo-locations
+
+Postcondition: Rider specifies staet and end geo-locations
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
+
+_US 10.02.01 _(added 2016-02-29)
+
+Title: ViewStartAndEnd
+
+Actor(s): Driver
+
+Goal: Driver views start and end locatiosn for a request
+
+Trigger: Drvier selelcts view locations option on request
+
+Precondition: Driver sees a request
+
+Postcondition: Driver sees start and end locations for a request
+
+Basic Flow:
+
+Exceptions:
+
+Qualities:
+
+Constraints:
+
+Includes:
+
+Extends:
+
+Related Artifacts:
+
+Notes:
+
+Open Issues:
+
+
