@@ -65,34 +65,66 @@ assertEquals("fiveshouldbefive",5,5);
 
 //US 01.07.01
 //As a rider, I want to confirm the completion of a request and enable payment.
-    public void 
+    public void testCompleteRequest(){
         Date date =  new Date();
         Uid user = Uid(1234);
         Uid driver = Uid(4321);
         driver.setEmail(test@gmail.com);
         Request request = newRequest("test", date, "T6G1H1", user);
         request.acceptRequest(driver);
+        request.confirmDriver(driver);
+        Boolean complete = request.completeRequest(); // calls payment with user and driver
+        assertBool(complete);
     }
 
 US 01.08.01
 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
-
+    public void testCompleteRequest(){
+        Date date =  new Date();
+        Uid user = Uid(1234);
+        Uid drivera = Uid(4321);
+        drivera.setEmail(test@gmail.com);
+        Uid driverb = Uid(4322);
+        driverb.setEmail(test@gmail.com);
+        Request request = newRequest("test", date, "T6G1H1", user);
+        request.acceptRequest(drivera);
+        request.acceptRequest(driverb);
+        ArrayList<Uid> driverList = request.getDrivers();
+        assertNotNull(driverList);
+    }
 
 Status
 
 US 02.01.01
 As a rider or driver, I want to see the status of a request that I am involved in
-
+    public void testRequestStatus{
+        Date date =  new Date();
+        Request request = newRequest("test", date, "T6G1H1");
+        String status = request.getStatus();
+        assertNotNull(status);
+    }
 User profile
 
 US 03.01.01
 As a user, I want a profile with a unique username and my contact information.
+    ////not sure how we're gonna store user data
 
 US 03.02.01
 As a user, I want to edit the contact information in my profile.
+    public void testEditContact(){
+        Uid user = Uid(1234);
+        user.setEmail("test@ualberta.ca");
+        user.setPhone(17801234567);
+    }
 
 US 03.03.01
 As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+    public void testFindUsername(){
+        Uid user = Uid(1234);
+        user.setUsername("Include_Bucket");
+        String userName = user.getUsername;
+        assertEquals(username, "Include_Bucket");
+    }
 
 Searching
 
