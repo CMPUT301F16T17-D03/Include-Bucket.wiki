@@ -1,3 +1,5 @@
+Example of use case descriptions: http://www.umanitoba.ca/faculties/management/faculty/btravica/9351/class9.ppt
+
 From: https://eclass.srv.ualberta.ca/mod/page/view.php?id=2053128 - October 6th
 Warning: This is subject to change!
 You are to design and implement a simple, attractive, and easy-to-use Android application to satisfy the following goals. Your design must be flexible enough to allow developers to extend or migrate it.
@@ -104,7 +106,7 @@ As a driver, I want to view start and end geo locations on a map for a request.
 
 ## Requests
 
-**_UC 01.01.01_**
+**_UC 01.01.01_ As a rider, I want to request rides between two locations.**
 
 Title: RequestRide
 
@@ -114,13 +116,19 @@ Goal: Request a ride between two locations.
 
 Trigger: Rider chooses request option
 
-Precondition: App open.
+Precondition: App open, user logged, connected online
 
 Postcondition: Rider has requested a ride.
+    server updated/file save
 
 Basic Flow:
+    1.0 user hits 'new ride' button - 1.1 activity opens
+    2.0 User adds a start, end, story, and a time
+    3.0 user confirms - 3.1 request is saved to file and to server 3.2 user is sent to request list activity
+    
 
-Exceptions:
+Alternate flow: 
+    2.a User cancels, jump to 3.2
 
 Qualities:
 
