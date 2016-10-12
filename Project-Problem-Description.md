@@ -201,19 +201,20 @@ Basic Flow: 1. Rider has an unaccepted Request already created.
 
 Exceptions: 1 Driver chooses to cancel their acceptance.
             1.1 Rider has a notification but cannot view the acceptance.
-            1.2
+            1.2 System returns to normal use state without acceptance.
 
-Qualities:
+Qualities: System notifies Rider when he is online to receive the acceptance in under 3 seconds. Selecting the notification will bring the User to a view of which Request was accepted.
 
-Constraints:
+Constraints: Only shows notifications if the User allows the app to show them.
+             User must be logged into their account.
 
-Includes:
+Includes: ViewAccepted
 
-Extends:
+Extends: ConfirmAcceptance, SeeStatus, AcceptanceAccepted
 
 Related Artifacts:
 
-Notes:
+Notes: Available to Rider's, but involves online components that relate to the Driver accepting a request already made.
 
 Open Issues:
 
