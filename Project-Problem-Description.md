@@ -106,7 +106,7 @@ As a driver, I want to view start and end geo locations on a map for a request.
 
 ## Requests
 
-**_UC 01.01.01_ As a rider, I want to request rides between two locations.**
+**_UC 01.01.01_ 
 
 Title: RequestRide
 
@@ -119,30 +119,37 @@ Trigger: Rider chooses request option
 Precondition: App open, user logged, connected online
 
 Postcondition: Rider has requested a ride.
-    server updated/file save
 
 Basic Flow:
-    1.0 user hits 'new ride' button - 1.1 activity opens
-    2.0 User adds a start, end, story, and a time
-    3.0 user confirms - 3.1 request is saved to file and to server 3.2 user is sent to request list activity
-    
 
-Alternate flow: 
-    2.a User cancels, jump to 3.2
+1 user hits 'new ride' button 
 
-Qualities:
+2 new ride screen opens
 
-Constraints:
+3 User adds a start, end, story, and a time
 
-Includes:
+4 user confirms 
 
-Extends:
+5 request list opens
+ 
 
-Related Artifacts:
+Exceptions: 
 
-Notes:
+3.0 User cancels, go to request list
 
-Open Issues:
+Qualities: System responds in under 3 seconds.
+
+Constraints: None
+
+Includes: None
+
+Extends: None
+
+Related Artifacts: US 01.01.01
+
+Notes: None
+
+Open Issues: None
 
 
 **_UC 01.02.01_**
@@ -159,12 +166,18 @@ Precondition: Rider has at least one request
 
 Postcondition: Rider has viewed the requests
 
-Basic Flow: 1. System has registered the view current requests option.
-            2. System displays a new view with a list of the User's current requests.
-            3. User can choose to back out of screen or select specific requests for more detail.
+Basic Flow: 
+1. System has registered the view current requests option.
 
-Exceptions: 1 User has no account in the App. a) Will display a message to log in or to create account.
-            2 There are no current requests belonging to the User. a) Will display a message stating there are no current requests.
+2. System displays a new view with a list of the User's current requests.
+
+3. User can choose to back out of screen or select specific requests for more detail.
+
+Exceptions: 
+
+1 User has no account in the App. a) Will display a message to log in or to create account.
+
+2 There are no current requests belonging to the User. a) Will display a message stating there are no current requests.
 
 Qualities: System responds in under 3 seconds with the list of current requests.
 
@@ -174,14 +187,14 @@ Includes: CancelRequest, SeeStatus
 
 Extends: RequestRide, NotifyRequestAccepted, ConfirmRequestComplete, ConfirmAcceptance, MakeRequestOffline
 
-Related Artifacts:
+Related Artifacts: US 01.02.01
 
 Notes: Only available when the user is a Rider, as Driver's have a different but related request viewer.
 
 Open Issues: 
 
 
-**_US 01.03.01_**
+**_UC 01.03.01_**
 
 Title: NotifyRequestAccepted
 
@@ -195,13 +208,21 @@ Precondition: Rider has a request
 
 Postcondition: Rider has been notified that request was accepted
 
-Basic Flow: 1. Rider has an unaccepted Request already created.
-            2. Driver views and chooses to accept the Rider's Request.
-            3. System sends a notification to the Rider to explain that a request has been accepted. 
+Basic Flow: 
 
-Exceptions: 1 Driver chooses to cancel their acceptance.
-            1.1 Rider has a notification but cannot view the acceptance.
-            1.2 System returns to normal use state without acceptance.
+1. Rider has an unaccepted Request already created.
+
+2. Driver views and chooses to accept the Rider's Request.
+
+3. System sends a notification to the Rider to explain that a request has been accepted. 
+
+Exceptions: 
+
+1 Driver chooses to cancel their acceptance.
+
+1.1 Rider has a notification but cannot view the acceptance.
+
+1.2 System returns to normal use state without acceptance.
 
 Qualities: System notifies Rider when he is online to receive the acceptance in under 3 seconds. Selecting the notification will bring the User to a view of which Request was accepted.
 
@@ -212,14 +233,14 @@ Includes: ViewAccepted
 
 Extends: ConfirmAcceptance, SeeStatus, AcceptanceAccepted
 
-Related Artifacts:
+Related Artifacts: US 01.03.01
 
 Notes: Available to Rider's, but involves online components that relate to the Driver accepting a request already made.
 
 Open Issues:
 
 
-**_US 01.04.01_**
+**_UC 01.04.01_**
 
 Title: CancelRequest
 
@@ -233,11 +254,19 @@ Precondition: Rider has a request
 
 Postcondition: Request is cancelled
 
-Basic Flow: 1. User selects to cancel request.
-            2. System uses pop-up to ensure User wants to cancel request.
-            3. The Request item is deleted by the System.
+Basic Flow: 
 
-Exceptions: 1 User selects to not cancel the request during the confirmation pop-up. a) Returns to previous screen
+1. User selects to cancel request.
+
+2. System uses pop-up to ensure User wants to cancel request.
+
+3. The Request item is deleted by the System.
+
+Exceptions: 
+
+1 User selects to not cancel the request during the confirmation pop-up. 
+
+a) Returns to previous screen
 
 Qualities: The Request is deleted from all storage on the phone. The Request is deleted within 3 seconds of user confirmation.
 
@@ -247,14 +276,14 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 01.04.01
 
 Notes:
 
 Open Issues:
 
 
-**_US 01.05.01_**
+**_UC 01.05.01_**
 
 Title: ContactDriver
 
@@ -264,27 +293,31 @@ Goal: Rider can phone or email driver who accepted request
 
 Trigger: Driver accepts request
 
-Precondition: There is a request and a driver accepted it
+Precondition: There is a request and both the rider and driver have accepted it
 
 Postcondition: Rider contacts driver
 
 Basic Flow:
 
-Exceptions:
+1. Rider selects the request they want to contact the driver for.
 
-Qualities:
+2. The system shows the driver's contact info.
 
-Constraints:
+Exceptions: None
 
-Includes:
+Qualities: System responds in under 3 seconds.
 
-Extends:
+Constraints: None
 
-Related Artifacts:
+Includes: None
 
-Notes:
+Extends: None
 
-Open Issues:
+Related Artifacts: US 01.05.01
+
+Notes: None
+
+Open Issues: None
 
 
 
