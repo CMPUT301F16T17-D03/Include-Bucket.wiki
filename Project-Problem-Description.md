@@ -126,7 +126,7 @@ Basic Flow:
 
 2 new ride screen opens
 
-3 User adds a start, end, story, and a time
+3 User adds a start, end, story, price and a time
 
 4 user confirms 
 
@@ -137,11 +137,15 @@ Exceptions:
 
 3.0 User cancels, go to request list
 
+3.0 User wants a price estimate
+
+3.1 Go to use case 01.06.01
+
 Qualities: System responds in under 3 seconds.
 
 Constraints: None
 
-Includes: None
+Includes: GetFairEstimate
 
 Extends: None
 
@@ -237,7 +241,7 @@ Related Artifacts: US 01.03.01
 
 Notes: Available to Rider's, but involves online components that relate to the Driver accepting a request already made.
 
-Open Issues:
+Open Issues: None
 
 
 **_UC 01.04.01_**
@@ -272,15 +276,15 @@ Qualities: The Request is deleted from all storage on the phone. The Request is 
 
 Constraints: User must be logged into their account, and must be deleting a Request from their own account. The Request item must have already been created prior to being cancelled.
 
-Includes: 
+Includes: None
 
-Extends:
+Extends: None
 
 Related Artifacts: US 01.04.01
 
-Notes:
+Notes: None
 
-Open Issues:
+Open Issues: None
 
 
 **_UC 01.05.01_**
@@ -321,7 +325,7 @@ Open Issues: None
 
 
 
-**_US 01.06.01_**
+**_UC 01.06.01_**
 
 Title: GetFairEstimate
 
@@ -331,27 +335,34 @@ Goal: Get a fair estimate to offer driver
 
 Trigger: Rider selects get fair estimate option
 
-Precondition: Rider expresses interest in requesting a ride
+Precondition: Rider is in create request screen and selects the get estimate option
 
-Postcondition: Rider knows a fair estimate for a fare
+Postcondition: Rider has a fair estimate for a fare
 
 Basic Flow:
 
+1. System shows user fair estimate
+
+
 Exceptions:
 
-Qualities:
+1.0 User doesn't like estimate
 
-Constraints:
+1.1 User can edit estimate
 
-Includes:
+Qualities: System outputs estimate in under 3 seconds. 
 
-Extends:
+Constraints: None
 
-Related Artifacts:
+Includes: None
 
-Notes:
+Extends: CreateRequest
 
-Open Issues:
+Related Artifacts: US 01.06.01
+
+Notes: None
+
+Open Issues: None
 
 
 **_US 01.07.01_**
