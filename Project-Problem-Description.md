@@ -159,17 +159,20 @@ Precondition: Rider has at least one request
 
 Postcondition: Rider has viewed the requests
 
-Basic Flow:
+Basic Flow: 1. System has registered the view current requests option.
+            2. System displays a new view with a list of the Rider's current requests.
+            3. Rider can choose to back out of screen or select specific requests for more detail.
 
-Exceptions:
+Exceptions: 0.1 Rider has no account in the App. a) Will display a message to log in or to create account.
+            2.1 There are no current requests belonging to the Rider. a) Will display a message stating there are no current requests.
 
-Qualities:
+Qualities: System responds in under 3 seconds with the list of current requests.
 
-Constraints:
+Constraints: Use only current Rider's requests (specific user based).
 
-Includes:
+Includes: CancelRequest, 
 
-Extends:
+Extends: RequestRide, NotifyRequestAccepted, 
 
 Related Artifacts:
 
@@ -321,7 +324,7 @@ Goal: Confirm request is completed and enable payment.
 
 Trigger: Rider selects request completed option
 
-Precondition: Request is conpleted
+Precondition: Request is completed
 
 Postcondition: Payment is enabled and request is completed
 
