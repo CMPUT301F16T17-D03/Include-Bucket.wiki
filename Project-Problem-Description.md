@@ -160,25 +160,25 @@ Precondition: Rider has at least one request
 Postcondition: Rider has viewed the requests
 
 Basic Flow: 1. System has registered the view current requests option.
-            2. System displays a new view with a list of the Rider's current requests.
-            3. Rider can choose to back out of screen or select specific requests for more detail.
+            2. System displays a new view with a list of the User's current requests.
+            3. User can choose to back out of screen or select specific requests for more detail.
 
-Exceptions: 0.1 Rider has no account in the App. a) Will display a message to log in or to create account.
-            2.1 There are no current requests belonging to the Rider. a) Will display a message stating there are no current requests.
+Exceptions: 1 User has no account in the App. a) Will display a message to log in or to create account.
+            2 There are no current requests belonging to the User. a) Will display a message stating there are no current requests.
 
 Qualities: System responds in under 3 seconds with the list of current requests.
 
-Constraints: Use only current Rider's requests (specific user based).
+Constraints: Use only current User's requests.
 
-Includes: CancelRequest, 
+Includes: CancelRequest, SeeStatus
 
-Extends: RequestRide, NotifyRequestAccepted, 
+Extends: RequestRide, NotifyRequestAccepted, ConfirmRequestComplete, ConfirmAcceptance, MakeRequestOffline
 
 Related Artifacts:
 
-Notes:
+Notes: Only available when the user is a Rider, as Driver's have a different but related request viewer.
 
-Open Issues:
+Open Issues: 
 
 
 **_US 01.03.01_**
@@ -195,9 +195,13 @@ Precondition: Rider has a request
 
 Postcondition: Rider has been notified that request was accepted
 
-Basic Flow:
+Basic Flow: 1. Rider has an unaccepted Request already created.
+            2. Driver views and chooses to accept the Rider's Request.
+            3. System sends a notification to the Rider to explain that a request has been accepted. 
 
-Exceptions:
+Exceptions: 1 Driver chooses to cancel their acceptance.
+            1.1 Rider has a notification but cannot view the acceptance.
+            1.2
 
 Qualities:
 
