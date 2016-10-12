@@ -233,15 +233,17 @@ Precondition: Rider has a request
 
 Postcondition: Request is cancelled
 
-Basic Flow:
+Basic Flow: 1. User selects to cancel request.
+            2. System uses pop-up to ensure User wants to cancel request.
+            3. The Request item is deleted by the System.
 
-Exceptions:
+Exceptions: 1 User selects to not cancel the request during the confirmation pop-up. a) Returns to previous screen
 
-Qualities:
+Qualities: The Request is deleted from all storage on the phone. The Request is deleted within 3 seconds of user confirmation.
 
-Constraints:
+Constraints: User must be logged into their account, and must be deleting a Request from their own account. The Request item must have already been created prior to being cancelled.
 
-Includes:
+Includes: 
 
 Extends:
 
