@@ -365,7 +365,7 @@ Notes: None
 Open Issues: None
 
 
-**_US 01.07.01_**
+**_UC 01.07.01_**
 
 Title: ConfirmRequestComplete
 
@@ -381,24 +381,28 @@ Postcondition: Payment is enabled and request is completed
 
 Basic Flow:
 
-Exceptions:
+1. Rider selects request completed option
 
-Qualities:
+2. System shows payment screen and updates request status to complete.
 
-Constraints:
+Exceptions: None
 
-Includes:
+Qualities: None
 
-Extends:
+Constraints: None
 
-Related Artifacts:
+Includes: None
 
-Notes:
+Extends: none
 
-Open Issues:
+Related Artifacts: US 01.07.01
+
+Notes: None
+
+Open Issues: none
 
 
-**_US 01.08.01_**
+**_UC 01.08.01_**
 
 Title: ConfirmAcceptance
 
@@ -408,27 +412,34 @@ Goal: Rider confirm's driver's acceptance
 
 Trigger: Rider selects accept option on the specific driver's acceptance.
 
-Precondition: A request exists
+Precondition: A request exists and a driver has accepted it
 
 Postcondition: Request is accepted and other acceptances are gone.
 
 Basic Flow:
 
+1. Rider selects accept the acceptance option
+
+2. Request is updated and other acceptances disappear, if they exist. 
+
 Exceptions:
 
-Qualities:
+2. no other acceptances
+2.1 just update 
 
-Constraints:
+Qualities: None
 
-Includes:
+Constraints: none
 
-Extends:
+Includes: none
 
-Related Artifacts:
+Extends: none
 
-Notes:
+Related Artifacts: US 01.08.01
 
-Open Issues:
+Notes: None
+
+Open Issues: None
 
 
 
