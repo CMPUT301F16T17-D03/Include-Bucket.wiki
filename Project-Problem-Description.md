@@ -665,8 +665,8 @@ Basic Flow:
 4. Driver sees list of open requests related to keyword.
 
 Exceptions:  
-- Driver spells location incorrectly.  
-- There are no open requests under the specified keyword.
+i. Driver spells location incorrectly.  
+ii. There are no open requests under the specified keyword.
 
 Qualities: System obtains open requests and affiliating information in under 3 seconds.
 
