@@ -613,32 +613,35 @@ Title: BrowseAndSearchOpenRequests
 
 Actor(s):Driver
 
-Goal: Browse and search open requests by geo-location
+Goal: Browse and search open requests by geo-location.
 
-Trigger: Driver selects view open requests option
+Trigger: Driver selects browse and search by geo-location option.
 
-Precondition: Driver knows geo-location
+Precondition: Driver knows geo-location.
 
-Postcondition: Driver sees open requests by geo-location
+Postcondition: Driver sees open requests by geo-location.
 
 Basic Flow:
+    1. Driver sees activity with the option to view open requests by geo-location.
+    2. Driver chooses ‘Map’ option.
+    3. Driver selects geo-location to view open request.
+    4. Driver sees list of open requests of specified geo-location.
 
-Exceptions:
+Exceptions: There are no open requests at the specified geo-location.
 
-Qualities:
+Qualities: System obtains open requests and affiliating information in under 3 seconds.
 
-Constraints:
+Constraints: Selected geo-location must be feasible (i.e. driver should not select a location in the middle of the Mediterranean Sea).
 
-Includes:
+Includes: SeeStatus
 
-Extends:
+Extends: ViewOpenRequests
 
 Related Artifacts: US 04.01.01
 
-Notes:
+Notes: None
 
-Open Issues:
-
+Open Issues: None
 
 
 **_US 04.02.01_**
@@ -647,32 +650,37 @@ Title: BrowseAndSearchByKeyword
 
 Actor(s): Driver
 
-Goal: Browse and search by keyword
+Goal: Browse and search open requests by keyword.
 
 Trigger: Driver selects browse and search by keyword option.
 
-Precondition: Driver knows keyword
+Precondition: Driver knows keyword.
 
-Postcondition: Driver sees open requests by geo-loaction
+Postcondition: Driver sees open requests by keyword.
 
 Basic Flow:
+    1. Driver sees activity with the option to view open requests by keyword.
+    2. Driver chooses ‘Keyword’ option.
+    3. Driver types in keyword in search text box.
+    4. Driver sees list of open requests related to keyword.
 
-Exceptions:
+Exceptions: 
+    - Driver spells location incorrectly.
+    - There are no open requests under the specified keyword.
 
-Qualities:
+Qualities: System obtains open requests and affiliating information in under 3 seconds.
 
-Constraints:
+Constraints: Driver must spell the keyword of the location correctly.
 
-Includes:
+Includes: SeeStatus
 
-Extends:
+Extends: ViewOpenRequests
 
 Related Artifacts: US 04.02.01
 
-Notes:
+Notes: None
 
-Open Issues:
-
+Open Issues: None
 
 
 ## Accepting
