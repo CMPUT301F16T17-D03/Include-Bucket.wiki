@@ -535,14 +535,23 @@ Precondition: User has a profile
 Postcondition: User has edited contact info
 
 Basic Flow:
+1) User selects Edit Contact Info
+2) System shows list of current info
+3) User selects which information to change
+4) System shows a text box
+5) User inputs new information and clicks accept
+6) System updates the new user information
 
 Exceptions:
+5 New information is not valid format (text instead of number etc)
+5.1 System outputs an error message and goes back to text box
+5.2 User can enter new, valid data or cancel the edit request
 
-Qualities:
+Qualities: System updates or sends exception message within 3 seconds. System updates with correct information and deletes the old information from database.
 
-Constraints:
+Constraints: Input data must be of correct form/length. Ex. Phone number cannot be letters and has to be 7 digits.
 
-Includes:
+Includes: 
 
 Extends:
 
