@@ -471,7 +471,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts:US 02.01.01
 
 Notes:
 
@@ -506,7 +506,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 03.01.01
 
 Notes:
 
@@ -540,7 +540,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 03.02.01
 
 Notes:
 
@@ -574,7 +574,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 03.03.01
 
 Notes:
 
@@ -610,7 +610,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 04.01.01
 
 Notes:
 
@@ -644,7 +644,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 04.02.01
 
 Notes:
 
@@ -680,7 +680,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 05.01.01
 
 Notes:
 
@@ -714,7 +714,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 05.02.01
 
 Notes:
 
@@ -748,7 +748,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 05.03.01
 
 Notes:
 
@@ -782,7 +782,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 05.04.01
 
 Notes:
 
@@ -819,7 +819,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 08.01.01
 
 Notes:
 
@@ -853,7 +853,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 08.02.01
 
 Notes:
 
@@ -887,7 +887,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 08.03.01
 
 Notes:
 
@@ -921,7 +921,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 08.04.01
 
 Notes:
 
@@ -958,7 +958,7 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 10.01.01
 
 Notes:
 
@@ -992,10 +992,9 @@ Includes:
 
 Extends:
 
-Related Artifacts:
+Related Artifacts: US 10.02.01
 
 Notes:
 
 Open Issues:
-
 
