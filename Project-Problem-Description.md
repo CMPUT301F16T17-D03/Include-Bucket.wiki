@@ -665,12 +665,12 @@ Basic Flow:
 4. Driver sees list of open requests related to keyword.
 
 Exceptions:  
-i. Driver spells location incorrectly.  
+i. Driver spells keyword incorrectly.  
 ii. There are no open requests under the specified keyword.
 
 Qualities: System obtains open requests and affiliating information in under 3 seconds.
 
-Constraints: Driver must spell the keyword of the location correctly.
+Constraints: Driver must spell the keyword (i.e. location, name of user of requested ride, etc.) correctly.
 
 Includes: SeeStatus
 
