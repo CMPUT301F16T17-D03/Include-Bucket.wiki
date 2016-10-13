@@ -1,3 +1,8 @@
+*Notes*
+Add Robotium license, if it has one.
+
+----
+
 Google Maps (Uses Creative Commons Attribution 3.0 License, and Apache 2.0 License):
 Your application needs an API key to access the Google Maps servers. The type of key you need is an API key with restriction for Android apps. The key is free. You can use it with any of your applications that call the Google Maps Android API, and it supports an unlimited number of users.
 
