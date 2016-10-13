@@ -793,32 +793,34 @@ Title: NotifyAcceptance
 
 Actor(s): Driver
 
-Goal: Driver is notified if ride offer is accepted
+Goal: Driver is notified if ride offer is accepted.
 
-Trigger: Rider accepts offer
+Trigger: Rider accepts offer.
 
-Precondition: Driver has offered a ride
+Precondition: Driver has offered a ride.
 
-Postcondition: Driver is notified that rider has accepted offer
+Postcondition: Driver is notified that rider has accepted offer.
 
-Basic Flow:
+Basic Flow:  
+1. System saves data that the rider has accepted a particular request.  
+2. Activity shows feedback that the rider has accepted the request (i.e. List item changes colour, or affiliated information displays ‘Request accepted’).  
 
-Exceptions:
+Exceptions:  
+i. Another driver accepted the request before they got a chance to accept it.
 
-Qualities:
+Qualities: Notifications of accepted requests are rendered to the driver within 3 seconds.
 
-Constraints:
+Constraints: None
 
-Includes:
+Includes: None
 
-Extends:
+Extends: None
 
 Related Artifacts: US 05.04.01
 
-Notes:
+Notes: None
 
-Open Issues:
-
+Open Issues: None
 
 
 
