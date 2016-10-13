@@ -831,12 +831,14 @@ Precondition: Driver has accepted at least one request and is offline
 Postcondition: Driver sees accepted requests while offine
 
 Basic Flow:
+1. System stores requests the Driver has accepted
+2. Accepted requests are displayed in "Driver" menu.
 
 Exceptions:
 
-Qualities:
+Qualities: System responds in under 3 seconds with the list of current accepted requests.
 
-Constraints:
+Constraints: User is offline.
 
 Includes:
 
@@ -865,6 +867,8 @@ Precondition: Rider has made a request
 Postcondition: Rider sees requests while offline
 
 Basic Flow:
+1. System stores requests the Rider has made.
+2. Requests are displayed in "Rider" menu.
 
 Exceptions:
 
@@ -899,8 +903,11 @@ Precondition: Rider wants to make a request
 Postcondition: Rider's request will be sent once they are online
 
 Basic Flow:
+1. System stores request
+2. Request is made when device comes online.
 
 Exceptions:
+1. Device never connects, user lives out days with no internet. a) die of boredom
 
 Qualities:
 
@@ -928,19 +935,24 @@ Goal: Driver sends acceptance of request once online
 
 Trigger: Driver is offline and selects send acceptance option
 
-Precondition: Driver wants to accept request
+Precondition: Driver wants to accept request, system has stored requests, device is offline
 
 Postcondition: Driver's request is sent once online
 
 Basic Flow:
+1. Driver browses requests
+2. Driver selects request to accept
+3. System stores acceptance
+4. Sends acceptance once online
 
 Exceptions:
+1. Request canceled/completed before coming online again a) Driver is notified 
 
 Qualities:
 
 Constraints:
 
-Includes:
+Includes: SeeRequestsOffline
 
 Extends:
 
