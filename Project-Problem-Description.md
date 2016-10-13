@@ -551,15 +551,15 @@ Qualities: System updates or sends exception message within 3 seconds. System up
 
 Constraints: Input data must be of correct form/length. Ex. Phone number cannot be letters and has to be 7 digits.
 
-Includes: 
+Includes: ShowContactInfo
 
-Extends:
+Extends: MakeProfile
 
 Related Artifacts: US 03.02.01
 
-Notes:
+Notes: Is essentially a modified MakeProfile page
 
-Open Issues:
+Open Issues: None
 
 
 
@@ -578,23 +578,31 @@ Precondition: User is presented with username
 Postcondition: User sees contact info associated with the username
 
 Basic Flow:
+1) System shows another User's profile (driver that accepted his request)
+2) User selects to view more information
+3) System displays contact info from other User's profile (visible information)
 
 Exceptions:
+2 User's profile is deleted before being viewed
+2.1 System displays message that the User no longer exists
 
 Qualities:
+Displays most recent contact information (when request is sent). System loads information in under 3 seconds.
 
 Constraints:
+User's must have had some form of interaction, via requests
 
-Includes:
+Includes: None
 
 Extends:
+ContactDriver
+MakeProfile
 
 Related Artifacts: US 03.03.01
 
-Notes:
+Notes: Not all profile information may be shown, but relevant information to the request/accept system would be
 
-Open Issues:
-
+Open Issues: None
 
 
 ## Searching
