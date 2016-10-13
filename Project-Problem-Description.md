@@ -460,22 +460,24 @@ Precondition: A request exists that the actor is involved in
 Postcondition: The actor sees the request
 
 Basic Flow:
+1. User selects request
+2. Request status is displayed
 
-Exceptions:
+Exceptions: None
 
-Qualities:
+Qualities: None
 
-Constraints:
+Constraints:None
 
-Includes:
+Includes: None
 
-Extends:
+Extends: None
 
-Related Artifacts:US 02.01.01
+Related Artifacts: US 02.01.01
 
-Notes:
+Notes: None
 
-Open Issues:
+Open Issues: None
 
 
 ## User profile
@@ -490,11 +492,15 @@ Goal: Make a profile with a unique username and contact info
 
 Trigger: User selects make profile option
 
-Precondition: User opens app
-
+Precondition: User opens app, User does not have an account, An account is not logged on
 Postcondition: User has a profile with a unique username and contact info
 
 Basic Flow:
+1. User specifies the make an account option
+2. Information input screen- username, email, phone number, password, confirm password
+3. User enters information correctly, and has a unique username.
+4. Information is added to database
+5. System sends confirmation email (or not, depends how classy we want to be)
 
 Exceptions:
 
@@ -997,4 +1003,3 @@ Related Artifacts: US 10.02.01
 Notes:
 
 Open Issues:
-
