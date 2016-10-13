@@ -977,7 +977,7 @@ Open Issues:
 
 ## Location
 
-**_US 10.01.01_**
+**_US 10.01.01_**  As a rider, I want to specify a start and end geo locations on a map for a request.
 
 Title: SpecifyStartAndEnd
 
@@ -987,11 +987,19 @@ Goal: Specify start and end location of request
 
 Trigger: Rider selects specify start and end locations option
 
-Precondition: Rider knows start and end geo-locations
+Precondition: Rider knows start and end geo-locations, rider is on the New Request Activity.
 
-Postcondition: Rider specifies staet and end geo-locations
+Postcondition: Rider specifies start and end geo-locations
 
-Basic Flow:
+Basic Flow: 
+    1.0 rider selects the start location using the text input.
+    1.1 System converts entered text to a location, and places a marker.
+    2.0 rider selects the end location using the second text input    
+    2.1 System converts entered text to a location, and places a marker.
+
+Alternate Flow:
+    1.a rider sets location by tapping the map.
+    2.a rider sets location by tapping the map.
 
 Exceptions:
 
