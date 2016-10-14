@@ -1,4 +1,4 @@
-## UC 01.01.01
+## _**UC 01.01.01**_
 Title: RequestRide
 
 Actor(s): Rider
@@ -38,7 +38,7 @@ Notes: None
 Open Issues: None
 
 
-_**UC 01.02.01**_
+## _**UC 01.02.01**_
 
 Title: SeeCurrentRequests
 
