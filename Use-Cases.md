@@ -12,25 +12,17 @@ Precondition: App open, user logged, connected online
 
 Postcondition: Rider has requested a ride.
 
-Basic Flow:
+Basic Flow:  
+1. User hits 'new ride' button  
+2. new ride screen opens  
+3. User adds a start, end, story, price and a time  
+4. user confirms  
+5. request list opens  
 
-1 user hits 'new ride' button
-
-2 new ride screen opens
-
-3 User adds a start, end, story, price and a time
-
-4 user confirms
-
-5 request list opens
-
-Exceptions:
-
-3.0 User cancels, go to request list
-
-3.0 User wants a price estimate
-
-3.1 Go to use case 01.06.01
+Exceptions:  
+3.0 User cancels, go to request list  
+3.0 User wants a price estimate  
+3.1 Go to use case 01.06.01  
 
 Qualities: System responds in under 3 seconds.
 
@@ -46,6 +38,7 @@ Notes: None
 
 Open Issues: None
 
+
 _**UC 01.02.01**_
 
 Title: SeeCurrentRequests
@@ -60,17 +53,14 @@ Precondition: Rider has at least one request
 
 Postcondition: Rider has viewed the requests
 
-Basic Flow: 1. System has registered the view current requests option.
+Basic Flow:  
+1. System has registered the view current requests option.  
+2. System displays a new view with a list of the User's current requests.  
+3. User can choose to back out of screen or select specific requests for more detail.
 
-    System displays a new view with a list of the User's current requests.
-
-    User can choose to back out of screen or select specific requests for more detail.
-
-Exceptions:
-
-1 User has no account in the App. a) Will display a message to log in or to create account.
-
-2 There are no current requests belonging to the User. a) Will display a message stating there are no current requests.
+Exceptions:  
+1. User has no account in the App. a) Will display a message to log in or to create account.  
+2. There are no current requests belonging to the User. a) Will display a message stating there are no current requests.  
 
 Qualities: System responds in under 3 seconds with the list of current requests.
 
@@ -84,7 +74,8 @@ Related Artifacts: US 01.02.01
 
 Notes: Only available when the user is a Rider, as Driver's have a different but related request viewer.
 
-Open Issues:
+Open Issues: None
+
 
 _**UC 01.03.01**_
 
@@ -100,20 +91,14 @@ Precondition: Rider has a request
 
 Postcondition: Rider has been notified that request was accepted
 
-Basic Flow:
+Basic Flow:  
+1. Rider has an unaccepted Request already created.  
+2. Driver views and chooses to accept the Rider's Request.  
+3. System sends a notification to the Rider to explain that a request has been accepted.
 
-    Rider has an unaccepted Request already created.
-
-    Driver views and chooses to accept the Rider's Request.
-
-    System sends a notification to the Rider to explain that a request has been accepted.
-
-Exceptions:
-
-1 Driver chooses to cancel their acceptance.
-
-1.1 Rider has a notification but cannot view the acceptance.
-
+Exceptions:  
+1.0 Driver chooses to cancel their acceptance.  
+1.1 Rider has a notification but cannot view the acceptance.  
 1.2 System returns to normal use state without acceptance.
 
 Qualities: System notifies Rider when he is online to receive the acceptance in under 3 seconds. Selecting the notification will bring the User to a view of which Request was accepted.
@@ -130,6 +115,7 @@ Notes: Available to Rider's, but involves online components that relate to the D
 
 Open Issues: None
 
+
 _**UC 01.04.01**_
 
 Title: CancelRequest
@@ -144,19 +130,14 @@ Precondition: Rider has a request
 
 Postcondition: Request is cancelled
 
-Basic Flow:
+Basic Flow:  
+1. User selects to cancel request.  
+2. System uses pop-up to ensure User wants to cancel request.  
+3. The Request item is deleted by the System.
 
-    User selects to cancel request.
-
-    System uses pop-up to ensure User wants to cancel request.
-
-    The Request item is deleted by the System.
-
-Exceptions:
-
-1 User selects to not cancel the request during the confirmation pop-up.
-
-a) Returns to previous screen
+Exceptions:  
+1 User selects to not cancel the request during the confirmation pop-up.  
+    a) Returns to previous screen
 
 Qualities: The Request is deleted from all storage on the phone. The Request is deleted within 3 seconds of user confirmation.
 
@@ -172,6 +153,7 @@ Notes: None
 
 Open Issues: None
 
+
 _**UC 01.05.01**_
 
 Title: ContactDriver
@@ -186,11 +168,9 @@ Precondition: There is a request and both the rider and driver have accepted it
 
 Postcondition: Rider contacts driver
 
-Basic Flow:
-
-    Rider selects the request they want to contact the driver for.
-
-    The system shows the driver's contact info.
+Basic Flow:  
+1. Rider selects the request they want to contact the driver for.  
+2. The system shows the driver's contact info.
 
 Exceptions: None
 
@@ -208,6 +188,7 @@ Notes: None
 
 Open Issues: None
 
+
 _**UC 01.06.01**_
 
 Title: GetFairEstimate
@@ -222,14 +203,11 @@ Precondition: Rider is in create request screen and selects the get estimate opt
 
 Postcondition: Rider has a fair estimate for a fare
 
-Basic Flow:
+Basic Flow:  
+1. System shows user fair estimate
 
-    System shows user fair estimate
-
-Exceptions:
-
-1.0 User doesn't like estimate
-
+Exceptions:  
+1.0 User doesn't like estimate  
 1.1 User can edit estimate
 
 Qualities: System outputs estimate in under 3 seconds.
@@ -246,6 +224,8 @@ Notes: None
 
 Open Issues: None
 
+
+
 _**UC 01.07.01**_
 
 Title: ConfirmRequestComplete
@@ -260,11 +240,9 @@ Precondition: Request is completed
 
 Postcondition: Payment is enabled and request is completed
 
-Basic Flow:
-
-    Rider selects request completed option
-
-    System shows payment screen and updates request status to complete.
+Basic Flow:  
+1. Rider selects request completed option  
+2. System shows payment screen and updates request status to complete.
 
 Exceptions: None
 
@@ -280,7 +258,10 @@ Related Artifacts: US 01.07.01
 
 Notes: None
 
-Open Issues: none
+Open Issues: None
+
+
+
 
 _**UC 01.08.01**_
 
@@ -296,30 +277,29 @@ Precondition: A request exists and a driver has accepted it
 
 Postcondition: Request is accepted and other acceptances are gone.
 
-Basic Flow:
+Basic Flow:  
+1. Rider selects 'Accept'
+2. Request is updated and other acceptances disappear, if they exist.
 
-    Rider selects accept the acceptance option
-
-    Request is updated and other acceptances disappear, if they exist.
-
-Exceptions:
-
-    no other acceptances 2.1 just update
+Exceptions:  
+1. No other acceptances
 
 Qualities: None
 
-Constraints: none
+Constraints: None
 
-Includes: none
+Includes: None
 
-Extends: none
+Extends: None
 
 Related Artifacts: US 01.08.01
 
 Notes: None
 
 Open Issues: None
-Status
+
+
+### Status
 
 _**UC 02.01.01**_
 
@@ -335,7 +315,9 @@ Precondition: A request exists that the actor is involved in
 
 Postcondition: The actor sees the request
 
-Basic Flow: 1. User selects request 2. Request status is displayed
+Basic Flow:  
+1. User selects request  
+2. Request status is displayed
 
 Exceptions: None
 
@@ -352,7 +334,9 @@ Related Artifacts: US 02.01.01
 Notes: None
 
 Open Issues: None
-User profile
+
+
+### User profile
 
 _**UC 03.01.01**_
 
@@ -366,9 +350,16 @@ Trigger: User selects make profile option
 
 Precondition: User opens app, User does not have an account, An account is not logged on Postcondition: User has a profile with a unique username and contact info
 
-Basic Flow: 1. User specifies the make an account option 2. Information input screen- username, email, phone number, password, confirm password 3. User enters information correctly, and has a unique username. 4. Information is added to database 5. System sends confirmation email (or not, depends how classy we want to be)
+Basic Flow:  
+    1. User specifies the make an account option  
+    2. Information input screen- username, email, phone number, password, confirm password  
+    3. User enters information correctly, and has a unique username.  
+    4. Information is added to database  
+    5. System sends confirmation email (or not, depends how classy we want to be)
 
-Exceptions: 1. Username already exists. a) Prompt user to enter a different username. Provide hint for username suggestions.
+Exceptions:  
+1. Username already exists. 
+    a) Prompt user to enter a different username. Provide hint for username suggestions.
 
 Qualities: Responds in under 3 second.
 
@@ -384,6 +375,8 @@ Notes: None
 
 Open Issues: None
 
+
+
 _**UC 03.02.01**_
 
 Title: EditContactInfo
@@ -398,9 +391,18 @@ Precondition: User has a profile
 
 Postcondition: User has edited contact info
 
-Basic Flow: 1) User selects Edit Contact Info 2) System shows list of current info 3) User selects which information to change 4) System shows a text box 5) User inputs new information and clicks accept 6) System updates the new user information
+Basic Flow:  
+1. User selects Edit Contact Info  
+2. System shows list of current info  
+3. User selects which information to change  
+4. System shows a text box  
+5. User inputs new information and clicks accept  
+6. System updates the new user information
 
-Exceptions: 5 New information is not valid format (text instead of number etc) 5.1 System outputs an error message and goes back to text box 5.2 User can enter new, valid data or cancel the edit request
+Exceptions: 
+5.0 New information is not valid format (text instead of number etc)  
+5.1 System outputs an error message and goes back to text box  
+5.2 User can enter new, valid data or cancel the edit request
 
 Qualities: System updates or sends exception message within 3 seconds. System updates with correct information and deletes the old information from database.
 
@@ -416,6 +418,8 @@ Notes: Is essentially a modified MakeProfile page
 
 Open Issues: None
 
+
+
 _**UC 03.03.01**_
 
 Title: ShowContactInfo
@@ -430,9 +434,14 @@ Precondition: User is presented with username
 
 Postcondition: User sees contact info associated with the username
 
-Basic Flow: 1) System shows another User's profile (driver that accepted his request) 2) User selects to view more information 3) System displays contact info from other User's profile (visible information)
+Basic Flow:  
+1. System shows another User's profile (driver that accepted his request)  
+2. User selects to view more information  
+3. System displays contact info from other User's profile (visible information)
 
-Exceptions: 2 User's profile is deleted before being viewed 2.1 System displays message that the User no longer exists
+Exceptions:  
+2.0 User's profile is deleted before being viewed  
+2.1 System displays message that the User no longer exists
 
 Qualities: Displays most recent contact information (when request is sent). System loads information in under 3 seconds.
 
@@ -448,6 +457,8 @@ Notes: Not all profile information may be shown, but relevant information to the
 
 Open Issues: None
 Searching
+
+
 
 _**UC 04.01.01**_
 
@@ -484,6 +495,8 @@ Related Artifacts: US 04.01.01
 Notes: None
 
 Open Issues: None
+
+
 
 _**UC 04.02.01**_
 
@@ -522,7 +535,10 @@ Related Artifacts: US 04.02.01
 Notes: None
 
 Open Issues: None
-Accepting
+
+
+
+### Accepting
 
 _**UC 05.01.01 **_
 
@@ -538,9 +554,16 @@ Precondition: Driver agrees with request
 
 Postcondition: Driver accepts request.
 
-Basic Flow: 1) System displays list of potential Rider Requests. 2) Driver selects potential Request to complete. 3) System displays information about the Request for the Driver. 4) Driver accepts the Request and inserts a requested price. 5) System sends a notification to the Rider that their Request has been Accepted.
+Basic Flow:  
+1. System displays list of potential Rider Requests.  
+2. Driver selects potential Request to complete.  
+3. System displays information about the Request for the Driver.  
+4. Driver accepts the Request and inserts a requested price.  
+5. System sends a notification to the Rider that their Request has been Accepted.
 
-Exceptions: 3.0 Driver declines Request 3.1 System removes that Request from the Driver's list and sends the User back to list of potential Requests.
+Exceptions:  
+3.0 Driver declines Request  
+3.1 System removes that Request from the Driver's list and sends the User back to list of potential Requests.
 
 Qualities: The specific Request information is delivered in under 3 seconds. All declined requests do not show up for the specific Driver account.
 
@@ -556,6 +579,8 @@ Notes: This was split into AcceptRequest and AcceptPayment instead of both at th
 
 Open Issues: None
 
+
+
 _**UC 05.01.02**_ THIS COULD PROBABLY BE TWO
 
 Title: AcceptPayment
@@ -568,13 +593,21 @@ Trigger: Driver selects accept payment option
 
 Precondition: Driver has completed the Request, Rider has sent payment. Postcondition: Driver receives payment on completion of a Request.
 
-Basic Flow: 1) Driver has completed request, Rider has Confirmed the request is complete. 2) System displays the payment amount for the Driver. 3) Driver accepts the payment. 4) System adds the amount to the Driver's account, and subtracts it from the Rider's account.
+Basic Flow:  
+1. Driver has completed request, Rider has Confirmed the request is complete.  
+2. System displays the payment amount for the Driver.  
+3. Driver accepts the payment.  
+4. System adds the amount to the Driver's account, and subtracts it from the Rider's account.
 
-Exceptions: 1.0 Rider never confirms the completion 1.1 The Driver can resolve this by filing a complaint
+Exceptions:  
+1.0 Rider never confirms the completion  
+1.1 The Driver can resolve this by filing a complaint  
 
-2.0 The payment amount is different than what was agreed upon 2.1 The Driver can resolve this by filing a complaint
+2.0 The payment amount is different than what was agreed upon  
+2.1 The Driver can resolve this by filing a complaint  
 
-4.0 Rider does not have enough funds to cover the payment 4.1 System automatically bills via attached credit card
+4.0 Rider does not have enough funds to cover the payment  
+4.1 System automatically bills via attached credit card
 
 Qualities: Accepting the payment will add available funds inside the app within 3 seconds when on line, both the Rider and the Driver need to be available for their funds to change (Rider first).
 
@@ -590,6 +623,8 @@ Notes: This was split into AcceptRequest and AcceptPayment instead of both at th
 
 Open Issues: None
 
+
+
 _**UC 05.02.01**_
 
 Title: ViewAccepted
@@ -604,16 +639,12 @@ Precondition: Driver has accepted at least one request
 
 Postcondition: Driver sees requests that are pending
 
-Basic Flow:
+Basic Flow:  
+1. Driver selects view acceptances option  
+2. System shows pending requests
 
-    Driver selects view acceptances option
-
-    System shows pending requests
-
-Exceptions:
-
-2.0 no requests
-
+Exceptions:  
+2.0 no requests  
 2.1 system shows no requests
 
 Qualities: Shows views in under 3 seconds.
@@ -630,6 +661,8 @@ Notes: None
 
 Open Issues: None
 
+
+
 _**UC 05.03.01**_
 
 Title: AcceptanceAccepted
@@ -644,19 +677,19 @@ Precondition: Driver has accepted a request
 
 Postcondition: Driver sees status of acceptance
 
-Basic Flow:
+Basic Flow:  
+1. Driver selects view status option  
+2. System shows pending requests  
+3. Driver selects the request they want to see  
+4. System shows status of selected request
 
-    Driver selects view status option
+Exceptions:  
+Request gets canceled by rider.  
+    a) notify driver that rider canceled and update the driver request list.
 
-    system shows pending requests
-
-    Driver selects the request they want to see
-
-    system shows status of selected request
-
-Exceptions: request gets canceled by rider. a) notify driver that rider canceled and update the driver request list.
-
-Qualities: status display in under 3 seconds. The rider request pending list is updated with the status of the driver acceptance for the ride request.
+Qualities:  
+Status displays in under 3 seconds.  
+The rider request pending list is updated with the status of the driver acceptance for the ride request.
 
 Constraints: rider did not cancel ride request prior to driver acceptance, else driver is notified with a message.
 
@@ -666,9 +699,11 @@ Extends: accept Request
 
 Related Artifacts: US 05.03.01
 
-Notes: None.
+Notes: None
 
-Open Issues:
+Open Issues: None
+
+
 
 _**UC 05.04.01**_
 
@@ -684,8 +719,8 @@ Precondition: Driver has offered a ride.
 
 Postcondition: Driver is notified that rider has accepted offer.
 
-Basic Flow:
-1. System saves data that the rider has accepted a particular request.
+Basic Flow:  
+1. System saves data that the rider has accepted a particular request.  
 2. Activity shows feedback that the rider has accepted the request (i.e. List item changes colour, or affiliated information displays ‘Request accepted’).
 
 Exceptions:
@@ -704,7 +739,10 @@ Related Artifacts: US 05.04.01
 Notes: None
 
 Open Issues: None
-Offline behavior
+
+
+
+### Offline behavior
 
 _**UC 08.01.01**_
 
@@ -720,7 +758,9 @@ Precondition: Driver has accepted at least one request and is offline
 
 Postcondition: Driver sees accepted requests while offine
 
-Basic Flow: 1. System stores requests the Driver has accepted 2. Accepted requests are displayed in "Driver" menu.
+Basic Flow:  
+1. System stores requests the Driver has accepted  
+2. Accepted requests are displayed in "Driver" menu.
 
 Exceptions: None
 
@@ -738,6 +778,8 @@ Notes: None
 
 Open Issues:
 
+
+
 _**UC 08.02.01**_
 
 Title: SeeRequestsOffline
@@ -752,7 +794,9 @@ Precondition: Rider has made a request
 
 Postcondition: Rider sees requests while offline
 
-Basic Flow: 1. System stores requests the Rider has made. 2. Requests are displayed in "Rider" menu.
+Basic Flow:  
+1. System stores requests the Rider has made.  
+2. Requests are displayed in "Rider" menu.
 
 Exceptions: None
 
@@ -770,6 +814,8 @@ Notes: None.
 
 Open Issues:
 
+
+
 _**UC 08.03.01**_
 
 Title: MakeRequestOffline
@@ -784,9 +830,13 @@ Precondition: Rider wants to make a request
 
 Postcondition: Rider's request will be sent once they are online
 
-Basic Flow: 1. System stores request 2. Request is made when device comes online.
+Basic Flow:  
+1. System stores request  
+2. Request is made when device comes online.
 
-Exceptions: 1. Device never connects, user lives out days with no internet. a) die of boredom
+Exceptions:  
+1. Device never connects, user lives out days with no internet. 
+    a) die of boredom
 
 Qualities: None
 
@@ -802,6 +852,8 @@ Notes: None.
 
 Open Issues:
 
+
+
 _**UC 08.04.01**_
 
 Title: AcceptRequestOffline
@@ -816,9 +868,15 @@ Precondition: Driver wants to accept request, system has stored requests, device
 
 Postcondition: Driver's request is sent once online
 
-Basic Flow: 1. Driver browses requests 2. Driver selects request to accept 3. System stores acceptance 4. Sends acceptance once online
+Basic Flow:  
+1. Driver browses requests  
+2. Driver selects request to accept  
+3. System stores acceptance  
+4. Sends acceptance once online
 
-Exceptions: 1. Request canceled/completed before coming online again a) Driver is notified
+Exceptions:  
+1. Request canceled/completed before coming online again  
+    a) Driver is notified
 
 Qualities: Accepted request is stored in 3 seconds.
 
@@ -833,7 +891,10 @@ Related Artifacts: US 08.04.01
 Notes: None.
 
 Open Issues:
-Location
+
+
+
+### Location
 
 _**UC 10.01.01**_ As a rider, I want to specify a start and end geo locations on a map for a request.
 
@@ -849,12 +910,19 @@ Precondition: Rider knows start and end geo-locations, rider is on the New Reque
 
 Postcondition: Rider specifies start and end geo-locations
 
-Basic Flow: 1.0 rider selects the start location using the text input. 1.1 System converts entered text to a location, and places a marker. 2.0 rider selects the end location using the second text input
+Basic Flow:  
+1.0 rider selects the start location using the text input.  
+1.1 System converts entered text to a location, and places a marker.  
+2.0 rider selects the end location using the second text input
 2.1 System converts entered text to a location, and places a marker.
 
-Alternate Flow: 1.a rider sets location by tapping the map. 2.a rider sets location by tapping the map.
+Alternate Flow:  
+1.a rider sets location by tapping the map.  
+2.a rider sets location by tapping the map.
 
-Exceptions: 1.0 Location text entered by user does not correspond to location on map. a) Prompts with an error message and asks rider to re-enter the location. 
+Exceptions:  
+1.0 Location text entered by user does not correspond to location on map.  
+    a) Prompts with an error message and asks rider to re-enter the location. 
 
 Qualities: Notifies user within 3 seconds with acceptance or error message.
 
@@ -866,9 +934,11 @@ Extends: MakeRequest.
 
 Related Artifacts: US 10.01.01
 
-Notes: None.
+Notes: None
 
-Open Issues:
+Open Issues: None
+
+
 
 _**UC 10.02.01**_
 
@@ -884,12 +954,13 @@ Precondition: Driver sees a request
 
 Postcondition: Driver sees start and end locations for a request
 
-Basic Flow:
+Basic Flow:  
+1. Driver selects view locations option on a request  
+2. System shows start and end locations of that request
 
-    Driver selects view locations option on a request
-    System shows start and end locations of that request
-
-Exceptions: 2.0 Start or End locations are not within map boundaries 2.1 System displays message stating that the locations are not within the map limits
+Exceptions:  
+2.0 Start or End locations are not within map boundaries  
+2.1 System displays message stating that the locations are not within the map limits
 
 Qualities: Display is loaded within 3 seconds of request. The map should be zoomed to view both the start and end points, unless the zoom is maximized or minimized already.
 
