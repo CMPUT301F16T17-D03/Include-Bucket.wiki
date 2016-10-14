@@ -35,13 +35,13 @@ _As a driver, I want to accept a request I agree with [and accept that offered p
 ## Have done by November 1, 2016
 
 _**US 02.01.01**_  
-_As a rider or driver, I want to see the status of a request that I am involved in_
+_As a rider or driver, I want to see the status of a request that I am involved in._
 - User feedback: users should be able to see what happens when they ‘do something’
 - Successful apps are those with instant user feedback
 
 _**US 01.02.01**_  
 _As a rider, I want to see current requests I have open._
-- User feedback: the Rider should be able to see that the request was successful
+- User feedback: the Rider should be able to see that the request created was successful
 - Requests should be added to a ListView of Requests
 
 _**US 08.02.01**_  
@@ -65,6 +65,7 @@ _As a user, I want to edit the contact information in my profile._
 
 _**US 03.03.01**_  
 _As a user, I want to, when a username is presented for a thing, retrieve and show its contact information._
+- When a user creates an account, name and contact information should be entered; this same contact information will be used for retrieval/display.
 
 _**US 01.04.01**_  
 _As a rider, I want to cancel requests._
@@ -72,8 +73,10 @@ _As a rider, I want to cancel requests._
 _**US 01.06.01**_  
 _As a rider, I want an estimate of a fair fare to offer to drivers._
 - Will be mathematically calculated by distance in kilometres.
-- Use Google implemented API to render distance between locations (as stated in US 05.01.01)
+- Use Google implemented API to render distance between locations (as stated in US 05.01.01)  
 
+
+### Acceptance and Confirmation
 
 ## Have done by November 6, 2016
 
