@@ -47,6 +47,9 @@ _As a rider, I want to see current requests I have open._
 _**US 08.02.01**_  
 _As a rider, I want to see requests that I have made while offline._
 
+
+## Have done by November 3, 2016
+
 _**US 05.02.01**_  
 _As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations._  
 - User feedback:  the Driver should be able to see that accepted requests were successful  
@@ -54,7 +57,8 @@ _As a driver, I want to view a list of things I have accepted that are pending, 
 _**US 08.01.01**_  
 _As a driver, I want to see requests that I already accepted while offline._
 
-## Have done by November 2, 2016  
+
+## Have done by November 5, 2016  
 		
 _**US 03.02.01**_  
 _As a user, I want to edit the contact information in my profile._
@@ -68,10 +72,10 @@ _As a rider, I want to cancel requests._
 _**US 01.06.01**_  
 _As a rider, I want an estimate of a fair fare to offer to drivers._
 - Will be mathematically calculated by distance in kilometres.
-- Either the above, or use Google implemented API to render distance between locations (as stated in US 05.01.01)
+- Use Google implemented API to render distance between locations (as stated in US 05.01.01)
 
 
-## Have done by November 4, 2016
+## Have done by November 6, 2016
 
 _**US 01.08.01**_  
 _As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously._
