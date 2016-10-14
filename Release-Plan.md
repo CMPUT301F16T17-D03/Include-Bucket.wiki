@@ -1,4 +1,4 @@
-# Needed for Project Part 4: Due November 14, 2016
+_**Needed for Project Part 4: Due November 14, 2016**_
 
 ## Have done by October 28, 2016
 
@@ -62,4 +62,6 @@ _**As a rider, I want to cancel requests.**_
 
 _**US 01.06.01**_  
 _As a rider, I want an estimate of a fair fare to offer to drivers._
-- Will be mathematically calculated by distance in kilometers.
+- Will be mathematically calculated by distance in kilometres.
+- Either the above, or use Google implemented API to render distance between locations.  
+https://developers.google.com/maps/documentation/android-api/utility/
