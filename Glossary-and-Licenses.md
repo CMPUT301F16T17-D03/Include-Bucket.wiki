@@ -1,6 +1,3 @@
-*Notes*
-Add Robotium license, if it has one.
-
 Glossary:
 User- 
 noun
