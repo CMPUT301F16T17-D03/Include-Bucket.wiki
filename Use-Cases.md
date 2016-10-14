@@ -503,7 +503,6 @@ Notes: None
 Open Issues: None
 
 
-
 _**UC 04.02.01**_
 
 Title: BrowseAndSearchByKeyword
@@ -519,13 +518,19 @@ Precondition: Driver knows keyword.
 Postcondition: Driver sees open requests by keyword.
 
 Basic Flow:
+
 1. Driver sees activity with the option to view open requests by keyword.
+
 2. Driver chooses ‘Keyword’ option.
+
 3. Driver types in keyword in search text box.
+
 4. Driver sees list of open requests related to keyword.
 
 Exceptions:
+
 i. Driver spells keyword incorrectly.
+
 ii. There are no open requests under the specified keyword.
 
 Qualities: System obtains open requests and affiliating information in under 3 seconds.
