@@ -17,10 +17,6 @@ _**US 03.03.01**_
 _As a user, I want to, when a username is presented for a thing, retrieve and show its contact information._
 - When a user creates an account, name and contact information should be entered; this same contact information will be used for retrieval/display.
 
-_**US 01.05.01**_  
-_As a rider, I want to be able to phone or email the driver who accepted a request._  
-- When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
-
 ### Requests
 
 _**US 01.01.01**_  
@@ -112,6 +108,13 @@ _As a driver, I want to view start and end geo locations on a map for a request.
 
 _**US 04.01.01**_  
 _As a driver, I want to browse and search for open requests by geo-location._  
+- Is there a library that will assist with searching?
 
 _**US 04.02.01**_  
 _As a driver, I want to browse and search for open requests by keyword._
+- As above.
+
+_**US 01.05.01**_  
+_As a rider, I want to be able to phone or email the driver who accepted a request._  
+- When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
+- We should first determine whether we actually want our app to send real emails and make real phone calls. Does this mean we need some form of emailing system on the server to function properly? What are the connectivity requirements to make real calls?
