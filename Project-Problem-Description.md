@@ -687,42 +687,87 @@ Open Issues: None
 
 **_UC 05.01.01_** T
 
-Title: AcceptRequestandPayment
+Title: AcceptRequest
 
 Actor(s): Driver
 
-Goal: Driver accepts request and gets payment on completion
+Goal: Driver accepts request
 
 Trigger: Driver selects accept request option
 
-Precondition: Driver agrees with request, Driver has sufficient funds
+Precondition: Driver agrees with request
 
-Postcondition: Driver accepts request and receives payment on completion.
+Postcondition: Driver accepts request.
 
 Basic Flow:
-1. Driver agrees to request
-
-2. System notifies rider
-
-3. Driver gives ride
-
-3. Driver gets payment
+1) System displays list of potential Rider Requests.
+2) Driver selects potential Request to complete.
+3) System displays information about the Request for the Driver.
+4) Driver accepts the Request and inserts a requested price.
+5) System sends a notification to the Rider that their Request has been Accepted.
 
 Exceptions:
+3.0 Driver declines Request
+3.1 System removes that Request from the Driver's list and sends the User back to list of potential Requests.
 
 Qualities:
+The specific Request information is delivered in under 3 seconds. All declined requests do not show up for the specific Driver account.
 
 Constraints:
+Only a Driver can Accept requests from Riders.
 
-Includes:
+Includes: NotifyRequestAccepted, ViewOpenRequests
 
-Extends:
+Extends: RequestRide, SeeStatus
 
 Related Artifacts: US 05.01.01
 
-Notes:
+Notes: This was split into AcceptRequest and AcceptPayment instead of both at the same time.
 
-Open Issues:
+Open Issues: None
+
+**_US 05.01.02_** THIS COULD PROBABLY BE TWO
+
+Title: AcceptPayment
+
+Actor(s): Driver
+
+Goal: Driver receives payment on completion
+
+Trigger: Driver selects accept payment option
+
+Precondition: Driver has completed the Request, Rider has sent payment.
+Postcondition: Driver receives payment on completion of a Request.
+
+Basic Flow:
+1) Driver has completed request, Rider has Confirmed the request is complete.
+2) System displays the payment amount for the Driver.
+3) Driver accepts the payment.
+4) System adds the amount to the Driver's account, and subtracts it from the Rider's account. 
+
+Exceptions:
+1.0 Rider never confirms the completion
+1.1 The Driver can resolve this by filing a complaint
+
+2.0 The payment amount is different than what was agreed upon
+2.1 The Driver can resolve this by filing a complaint
+
+4.0 Rider does not have enough funds to cover the payment
+4.1 System automatically bills via attached credit card
+
+Qualities: Accepting the payment will add available funds inside the app within 3 seconds when on line, both the Rider and the Driver need to be available for their funds to change (Rider first).
+
+Constraints: Only a Driver can accept payment, the request payment is accepted for must be marked as complete.
+
+Includes: ConfirmRequestComplete, SeeStatus
+
+Extends: None
+
+Related Artifacts: US 05.01.01
+
+Notes: This was split into AcceptRequest and AcceptPayment instead of both at the same time.
+
+Open Issues: None
 
 
 
