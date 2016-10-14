@@ -1093,7 +1093,7 @@ Title: ViewStartAndEnd
 
 Actor(s): Driver
 
-Goal: Driver views start and end locatiosn for a request
+Goal: Driver views start and end locations for a request
 
 Trigger: Driver selects view locations option on request
 
@@ -1103,22 +1103,25 @@ Postcondition: Driver sees start and end locations for a request
 
 Basic Flow:
 
-1. driver selects view locations option on a request
-
-2. system shows start and end locations of that request
+1. Driver selects view locations option on a request
+2. System shows start and end locations of that request
 
 Exceptions:
+2.0 Start or End locations are not within map boundaries
+2.1 System displays message stating that the locations are not within the map limits
 
 Qualities:
+Display is loaded within 3 seconds of request. The map should be zoomed to view both the start and end points, unless the zoom is maximized or minimized already.
 
 Constraints:
+Request must have specified start and end locations. Only a Driver can view the requests.
 
-Includes:
+Includes: None
 
-Extends:
+Extends: SpecifyStartAndEnd
 
 Related Artifacts: US 10.02.01
 
-Notes:
+Notes: The full address will be available to the Driver as well.
 
-Open Issues:
+Open Issues: None
