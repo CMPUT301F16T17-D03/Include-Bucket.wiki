@@ -550,7 +550,7 @@ Open Issues: None
 
 ### Accepting
 
-## _**UC 05.01.01 **_
+## _**UC 05.01.01**_
 
 Title: AcceptRequest
 
