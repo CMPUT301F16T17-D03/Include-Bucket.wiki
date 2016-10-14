@@ -1,4 +1,4 @@
-**UC 01.01.01
+_**UC 01.01.01**_
 
 Title: RequestRide
 
@@ -46,7 +46,7 @@ Notes: None
 
 Open Issues: None
 
-UC 01.02.01
+_**UC 01.02.01**_
 
 Title: SeeCurrentRequests
 
@@ -86,7 +86,7 @@ Notes: Only available when the user is a Rider, as Driver's have a different but
 
 Open Issues:
 
-UC 01.03.01
+_**UC 01.03.01**_
 
 Title: NotifyRequestAccepted
 
@@ -130,7 +130,7 @@ Notes: Available to Rider's, but involves online components that relate to the D
 
 Open Issues: None
 
-UC 01.04.01
+_**UC 01.04.01**_
 
 Title: CancelRequest
 
@@ -172,7 +172,7 @@ Notes: None
 
 Open Issues: None
 
-UC 01.05.01
+_**UC 01.05.01**_
 
 Title: ContactDriver
 
@@ -208,7 +208,7 @@ Notes: None
 
 Open Issues: None
 
-UC 01.06.01
+_**UC 01.06.01**_
 
 Title: GetFairEstimate
 
