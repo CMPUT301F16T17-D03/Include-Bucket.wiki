@@ -1,6 +1,4 @@
-public void testNumbers(){
-assertEquals("fiveshouldbefive",5,5);
-}
+
 
 //US 01.01.01
 
@@ -23,7 +21,9 @@ assertEquals("fiveshouldbefive",5,5);
     }
 
 //US 01.03.01
+
 //As a rider, I want to be notified if my request is accepted.
+
     public void testAcceptRequest{
         Date date =  new Date();
         Uid user = Uid(1234);
@@ -34,7 +34,9 @@ assertEquals("fiveshouldbefive",5,5);
 
 
 //US 01.04.01
+
 //As a rider, I want to cancel requests.
+
     public void testCancelRequest{
         Date date =  new Date();
         Uid user = Uid(1234);
@@ -44,7 +46,9 @@ assertEquals("fiveshouldbefive",5,5);
     }
 
 //US 01.05.01
+
 //As a rider, I want to be able to phone or email the driver who accepted a request.
+
     public void testEmailDriver{
         Date date =  new Date();
         Uid user = Uid(1234);
@@ -56,7 +60,9 @@ assertEquals("fiveshouldbefive",5,5);
     }
 
 //US 01.06.01
+
 //As a rider, I want an estimate of a fair fare to offer to drivers.
+
     public void testFairFare{
     // compare to previous payments/mile? Does Uber list a rate?
         Float fare = getFare(5);
@@ -64,7 +70,9 @@ assertEquals("fiveshouldbefive",5,5);
     }
 
 //US 01.07.01
+
 //As a rider, I want to confirm the completion of a request and enable payment.
+
     public void testCompleteRequest(){
         Date date =  new Date();
         Uid user = Uid(1234);
@@ -77,8 +85,10 @@ assertEquals("fiveshouldbefive",5,5);
         assertBool(complete);
     }
 
-US 01.08.01
-As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
+//US 01.08.01
+
+//As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
+
     public void testCompleteRequest(){
         Date date =  new Date();
         Uid user = Uid(1234);
@@ -95,8 +105,10 @@ As a rider, I want to confirm a driver's acceptance. This allows us to choose fr
 
 Status
 
-US 02.01.01
-As a rider or driver, I want to see the status of a request that I am involved in
+//US 02.01.01
+
+//As a rider or driver, I want to see the status of a request that I am involved in
+
     public void testRequestStatus{
         Date date =  new Date();
         Request request = newRequest("test", date, "T6G1H1");
@@ -105,8 +117,9 @@ As a rider or driver, I want to see the status of a request that I am involved i
     }
 User profile
 
-US 03.01.01
-As a user, I want a profile with a unique username and my contact information.
+//US 03.01.01
+
+//As a user, I want a profile with a unique username and my contact information.
     ////not sure how we're gonna store user data
 
 US 03.02.01
