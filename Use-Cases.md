@@ -246,7 +246,7 @@ Notes: None
 
 Open Issues: None
 
-UC 01.07.01
+_**UC 01.07.01**_
 
 Title: ConfirmRequestComplete
 
@@ -282,7 +282,7 @@ Notes: None
 
 Open Issues: none
 
-UC 01.08.01
+_**UC 01.08.01**_
 
 Title: ConfirmAcceptance
 
@@ -321,7 +321,7 @@ Notes: None
 Open Issues: None
 Status
 
-UC 02.01.01
+_**UC 02.01.01**_
 
 Title: SeeStatus
 
@@ -354,7 +354,7 @@ Notes: None
 Open Issues: None
 User profile
 
-UC 03.01.01
+_**UC 03.01.01**_
 
 Title: MakeProfile
 
@@ -384,7 +384,7 @@ Notes: None
 
 Open Issues: None
 
-UC 03.02.01
+_**UC 03.02.01**_
 
 Title: EditContactInfo
 
@@ -416,7 +416,7 @@ Notes: Is essentially a modified MakeProfile page
 
 Open Issues: None
 
-UC 03.03.01
+_**UC 03.03.01**_
 
 Title: ShowContactInfo
 
@@ -449,7 +449,7 @@ Notes: Not all profile information may be shown, but relevant information to the
 Open Issues: None
 Searching
 
-UC 04.01.01
+_**UC 04.01.01**_
 
 Title: BrowseAndSearchOpenRequests
 
@@ -485,7 +485,7 @@ Notes: None
 
 Open Issues: None
 
-UC 04.02.01
+_**UC 04.02.01**_
 
 Title: BrowseAndSearchByKeyword
 
@@ -524,7 +524,7 @@ Notes: None
 Open Issues: None
 Accepting
 
-UC 05.01.01 T
+_**UC 05.01.01 **_
 
 Title: AcceptRequest
 
@@ -556,7 +556,7 @@ Notes: This was split into AcceptRequest and AcceptPayment instead of both at th
 
 Open Issues: None
 
-UC 05.01.02 THIS COULD PROBABLY BE TWO
+_**UC 05.01.02**_ THIS COULD PROBABLY BE TWO
 
 Title: AcceptPayment
 
@@ -590,7 +590,7 @@ Notes: This was split into AcceptRequest and AcceptPayment instead of both at th
 
 Open Issues: None
 
-UC 05.02.01
+_**UC 05.02.01**_
 
 Title: ViewAccepted
 
@@ -630,7 +630,7 @@ Notes: None
 
 Open Issues: None
 
-UC 05.03.01
+_**UC 05.03.01**_
 
 Title: AcceptanceAccepted
 
@@ -670,7 +670,7 @@ Notes: None.
 
 Open Issues:
 
-UC 05.04.01
+_**UC 05.04.01**_
 
 Title: NotifyAcceptance
 
@@ -706,7 +706,7 @@ Notes: None
 Open Issues: None
 Offline behavior
 
-UC 08.01.01
+_**UC 08.01.01**_
 
 Title: SeeAcceptedRequestsOffline
 
@@ -738,7 +738,7 @@ Notes: None
 
 Open Issues:
 
-UC 08.02.01
+_**UC 08.02.01**_
 
 Title: SeeRequestsOffline
 
@@ -770,7 +770,7 @@ Notes: None.
 
 Open Issues:
 
-UC 08.03.01
+_**UC 08.03.01**_
 
 Title: MakeRequestOffline
 
@@ -802,7 +802,7 @@ Notes: None.
 
 Open Issues:
 
-UC 08.04.01
+_**UC 08.04.01**_
 
 Title: AcceptRequestOffline
 
@@ -835,7 +835,7 @@ Notes: None.
 Open Issues:
 Location
 
-UC 10.01.01 As a rider, I want to specify a start and end geo locations on a map for a request.
+_**UC 10.01.01**_ As a rider, I want to specify a start and end geo locations on a map for a request.
 
 Title: SpecifyStartAndEnd
 
@@ -870,7 +870,7 @@ Notes: None.
 
 Open Issues:
 
-_UC 10.02.01 _(added 2016-02-29)
+_**UC 10.02.01**_
 
 Title: ViewStartAndEnd
 
