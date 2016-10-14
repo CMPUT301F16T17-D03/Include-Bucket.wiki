@@ -685,21 +685,28 @@ Open Issues: None
 
 ## Accepting
 
-**_US 05.01.01_** THIS COULD PROBABLY BE TWO
+**_UC 05.01.01_** T
 
 Title: AcceptRequestandPayment
 
 Actor(s): Driver
 
-Goal: Driver accpets request and gets payment on completion
+Goal: Driver accepts request and gets payment on completion
 
 Trigger: Driver selects accept request option
 
-Precondition: Driver agrees with request
+Precondition: Driver agrees with request, Driver has sufficient funds
 
-Postcondition: Driver accepts request and recieves payment on completion.
+Postcondition: Driver accepts request and receives payment on completion.
 
 Basic Flow:
+1. Driver agrees to request
+
+2. System notifies rider
+
+3. Driver gives ride
+
+3. Driver gets payment
 
 Exceptions:
 
@@ -719,7 +726,7 @@ Open Issues:
 
 
 
-**_US 05.02.01_**
+**_UC 05.02.01_**
 
 Title: ViewAccepted
 
@@ -735,7 +742,15 @@ Postcondition: Driver sees requests that are pending
 
 Basic Flow:
 
+1. Driver selects view acceptances option
+
+2. System shows pending requests
+
 Exceptions:
+
+2.0 no requests
+
+2.1 system shows no requests
 
 Qualities:
 
@@ -768,6 +783,14 @@ Precondition: Driver has accepted a request
 Postcondition: Driver sees status of acceptance
 
 Basic Flow:
+
+1. Driver selects view status option
+
+2. system shows pending requests
+
+3. Driver selects the request they want to see
+
+4. system shows status of selected request
 
 Exceptions:
 
@@ -1027,13 +1050,17 @@ Actor(s): Driver
 
 Goal: Driver views start and end locatiosn for a request
 
-Trigger: Drvier selelcts view locations option on request
+Trigger: Driver selects view locations option on request
 
 Precondition: Driver sees a request
 
 Postcondition: Driver sees start and end locations for a request
 
 Basic Flow:
+
+1. driver selects view locations option on a request
+
+2. system shows start and end locations of that request
 
 Exceptions:
 
