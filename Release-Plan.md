@@ -32,7 +32,7 @@ _As a driver, I want to accept a request I agree with [and accept that offered p
 - Those calculations can be implemented later; the main idea is that every request has the opportunity of being accepted by an available driver. Otherwise, what is the point of the app.
 
 
-## Have done by October 29, 2016
+## Have done by November 1, 2016
 
 _**US 02.01.01**_  
 _As a rider or driver, I want to see the status of a request that I am involved in_
@@ -44,12 +44,17 @@ _As a rider, I want to see current requests I have open._
 - User feedback: the Rider should be able to see that the request was successful
 - Requests should be added to a ListView of Requests
 
+_**US 08.02.01**_  
+_As a rider, I want to see requests that I have made while offline._
+
 _**US 05.02.01**_  
 _As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations._  
 - User feedback:  the Driver should be able to see that accepted requests were successful  
 
+_**US 08.01.01**_  
+_As a driver, I want to see requests that I already accepted while offline._
 
-## Have done by October 30, 2016  
+## Have done by November 2, 2016  
 		
 _**US 03.02.01**_  
 _As a user, I want to edit the contact information in my profile._
@@ -65,3 +70,21 @@ _As a rider, I want an estimate of a fair fare to offer to drivers._
 - Will be mathematically calculated by distance in kilometres.
 - Either the above, or use Google implemented API to render distance between locations.  
 https://developers.google.com/maps/documentation/android-api/utility/
+
+
+## Have done by November 4, 2016
+
+_**US 01.08.01**_  
+_As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously._
+
+_**US 01.07.01**_  
+_As a rider, I want to confirm the completion of a request and enable payment._
+
+_**US 05.03.01**_  
+_As a driver, I want to see if my acceptance was accepted._  
+
+_**US 05.04.01**_  
+_As a driver, I want to be notified if my ride offer was accepted._
+
+_**US 01.03.01**_  
+_As a rider, I want to be notified if my request is accepted._
