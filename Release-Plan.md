@@ -4,7 +4,7 @@ _**Needed for Project Part 4: Due November 14, 2016**_
 
 The core of the application is for users to create and accept ride requests. Thereby, the first few user stories should be done first, as they constitute the simplest form of the application.
 
-    i.e. User Account Created --> Request Made by Rider --> Request Accepted by Driver
+    User Account Created --> Request Made by Rider --> Request Accepted by Driver
 
 ### Create User Account
 
