@@ -1,6 +1,6 @@
 _**Needed for Project Part 4: Due November 14, 2016**_
 
-## Have done by October 28, 2016
+## Have done by October 30, 2016
 
 The core of the application is for users to create and accept ride requests. Thereby, the first few user stories should be done first, as they constitute the simplest form of the application.
 
