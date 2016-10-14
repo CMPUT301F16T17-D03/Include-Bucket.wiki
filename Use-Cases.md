@@ -476,10 +476,15 @@ Precondition: Driver knows geo-location.
 Postcondition: Driver sees open requests by geo-location.
 
 Basic Flow:
+
 1. Driver sees activity with the option to view open requests by geo-location.
+
 2. Driver chooses ‘Map’ option.
+
 3. Driver selects geo-location to view open request.
+
 4. Driver sees list of open requests of specified geo-location.
+
 
 Exceptions: There are no open requests at the specified geo-location.
 
