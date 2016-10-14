@@ -9,7 +9,9 @@ Off-line - When the User is unable to send Notifications to other Users.
 ----
 Google Maps License:
 https://developers.google.com/maps/documentation/android-api/start
+
 https://developers.google.com/site-policies#attribution
+
 https://developers.google.com/maps/documentation/android-api/reference
 
 GSON License:
