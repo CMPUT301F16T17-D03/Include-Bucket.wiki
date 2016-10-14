@@ -76,7 +76,7 @@ Notes: Only available when the user is a Rider, as Driver's have a different but
 Open Issues: None
 
 
-_**UC 01.03.01**_
+## _**UC 01.03.01**_
 
 Title: NotifyRequestAccepted
 
@@ -115,7 +115,7 @@ Notes: Available to Rider's, but involves online components that relate to the D
 Open Issues: None
 
 
-_**UC 01.04.01**_
+## _**UC 01.04.01**_
 
 Title: CancelRequest
 
@@ -153,7 +153,7 @@ Notes: None
 Open Issues: None
 
 
-_**UC 01.05.01**_
+## _**UC 01.05.01**_
 
 Title: ContactDriver
 
@@ -188,7 +188,7 @@ Notes: None
 Open Issues: None
 
 
-_**UC 01.06.01**_
+## _**UC 01.06.01**_
 
 Title: GetFairEstimate
 
@@ -225,7 +225,7 @@ Open Issues: None
 
 
 
-_**UC 01.07.01**_
+## _**UC 01.07.01**_
 
 Title: ConfirmRequestComplete
 
@@ -262,7 +262,7 @@ Open Issues: None
 
 
 
-_**UC 01.08.01**_
+## _**UC 01.08.01**_
 
 Title: ConfirmAcceptance
 
@@ -301,7 +301,7 @@ Open Issues: None
 
 ### Status
 
-_**UC 02.01.01**_
+## _**UC 02.01.01**_
 
 Title: SeeStatus
 
@@ -338,7 +338,7 @@ Open Issues: None
 
 ### User profile
 
-_**UC 03.01.01**_
+## _**UC 03.01.01**_
 
 Title: MakeProfile
 
@@ -377,7 +377,7 @@ Open Issues: None
 
 
 
-_**UC 03.02.01**_
+## _**UC 03.02.01**_
 
 Title: EditContactInfo
 
@@ -420,7 +420,7 @@ Open Issues: None
 
 
 
-_**UC 03.03.01**_
+## _**UC 03.03.01**_
 
 Title: ShowContactInfo
 
@@ -460,7 +460,7 @@ Searching
 
 
 
-_**UC 04.01.01**_
+## _**UC 04.01.01**_
 
 Title: BrowseAndSearchOpenRequests
 
@@ -502,7 +502,7 @@ Notes: None
 Open Issues: None
 
 
-_**UC 04.02.01**_
+## _**UC 04.02.01**_
 
 Title: BrowseAndSearchByKeyword
 
@@ -550,7 +550,7 @@ Open Issues: None
 
 ### Accepting
 
-_**UC 05.01.01 **_
+## _**UC 05.01.01 **_
 
 Title: AcceptRequest
 
@@ -591,7 +591,7 @@ Open Issues: None
 
 
 
-_**UC 05.01.02**_ THIS COULD PROBABLY BE TWO
+## _**UC 05.01.02**_ THIS COULD PROBABLY BE TWO
 
 Title: AcceptPayment
 
@@ -635,7 +635,7 @@ Open Issues: None
 
 
 
-_**UC 05.02.01**_
+## _**UC 05.02.01**_
 
 Title: ViewAccepted
 
@@ -673,7 +673,7 @@ Open Issues: None
 
 
 
-_**UC 05.03.01**_
+## _**UC 05.03.01**_
 
 Title: AcceptanceAccepted
 
@@ -715,7 +715,7 @@ Open Issues: None
 
 
 
-_**UC 05.04.01**_
+## _**UC 05.04.01**_
 
 Title: NotifyAcceptance
 
@@ -754,7 +754,7 @@ Open Issues: None
 
 ### Offline behavior
 
-_**UC 08.01.01**_
+## _**UC 08.01.01**_
 
 Title: SeeAcceptedRequestsOffline
 
@@ -790,7 +790,7 @@ Open Issues:
 
 
 
-_**UC 08.02.01**_
+## _**UC 08.02.01**_
 
 Title: SeeRequestsOffline
 
@@ -826,7 +826,7 @@ Open Issues:
 
 
 
-_**UC 08.03.01**_
+## _**UC 08.03.01**_
 
 Title: MakeRequestOffline
 
@@ -864,7 +864,7 @@ Open Issues:
 
 
 
-_**UC 08.04.01**_
+## _**UC 08.04.01**_
 
 Title: AcceptRequestOffline
 
@@ -906,7 +906,8 @@ Open Issues:
 
 ### Location
 
-_**UC 10.01.01**_ As a rider, I want to specify a start and end geo locations on a map for a request.
+## _**UC 10.01.01**_  
+_As a rider, I want to specify a start and end geo locations on a map for a request._
 
 Title: SpecifyStartAndEnd
 
@@ -950,7 +951,7 @@ Open Issues: None
 
 
 
-_**UC 10.02.01**_
+## _**UC 10.02.01**_
 
 Title: ViewStartAndEnd
 
