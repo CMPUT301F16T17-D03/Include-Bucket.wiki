@@ -13,6 +13,10 @@ _As a user, I want a profile with a unique username and my contact information._
 - The first thing a user sees is the Login/Create Account activity
 - Without a User account, the application cannot be used
 
+_**US 03.03.01**_  
+_As a user, I want to, when a username is presented for a thing, retrieve and show its contact information._
+- When a user creates an account, name and contact information should be entered; this same contact information will be used for retrieval/display.
+
 _**US 01.05.01**_  
 _As a rider, I want to be able to phone or email the driver who accepted a request._  
 - When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
@@ -62,10 +66,6 @@ _As a driver, I want to see requests that I already accepted while offline._
 		
 _**US 03.02.01**_  
 _As a user, I want to edit the contact information in my profile._
-
-_**US 03.03.01**_  
-_As a user, I want to, when a username is presented for a thing, retrieve and show its contact information._
-- When a user creates an account, name and contact information should be entered; this same contact information will be used for retrieval/display.
 
 _**US 01.04.01**_  
 _As a rider, I want to cancel requests._
