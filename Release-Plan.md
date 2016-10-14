@@ -58,13 +58,24 @@ _**US 08.01.01**_
 _As a driver, I want to see requests that I already accepted while offline._
 
 
-## Have done by November 6, 2016  
-		
+## Have done by November 5, 2016
+
 _**US 03.02.01**_  
 _As a user, I want to edit the contact information in my profile._
 
 _**US 01.04.01**_  
 _As a rider, I want to cancel requests._
+
+
+## Have done by November 6, 2016  
+
+_**US 10.01.01**_  
+_As a rider, I want to specify a start and end geo locations on a map for a request._  
+- Android's website (specified in the link above under US 05.01.01) should provide us the details that will help us understand how to translate addresses to geo locations on a map.
+
+_**US 10.02.01**_  
+_As a driver, I want to view start and end geo locations on a map for a request._  
+- As above
 
 _**US 01.06.01**_  
 _As a rider, I want an estimate of a fair fare to offer to drivers._
@@ -96,19 +107,15 @@ _As a rider, I want to be notified if my request is accepted._'
 
 _**US 08.03.01**_  
 _As a rider, I want to make requests that will be sent once I get connectivity again._  
+- The code base prototype does not need to function through an online connection yet; this can wait.
 
 _**US 08.04.01**_  
 _As a driver, I want to accept requests that will be sent once I get connectivity again._  
-
-_**US 10.01.01**_  
-_As a rider, I want to specify a start and end geo locations on a map for a request._  
-
-_**US 10.02.01**_  
-_As a driver, I want to view start and end geo locations on a map for a request._  
+- As above.
 
 _**US 04.01.01**_  
 _As a driver, I want to browse and search for open requests by geo-location._  
-- Is there a library that will assist with searching?
+- Before implementing this we have to get familiar with elastic search.
 
 _**US 04.02.01**_  
 _As a driver, I want to browse and search for open requests by keyword._
