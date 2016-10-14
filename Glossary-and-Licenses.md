@@ -13,6 +13,8 @@ Notifications - The User's device notification system (phone vibrate and a messa
 Off-line - When the User is unable to send Notifications to other Users.
 
 ----
+Licenses:
+
 Google Maps License:
 https://developers.google.com/maps/documentation/android-api/start
 
