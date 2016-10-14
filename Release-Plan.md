@@ -36,17 +36,17 @@ _As a driver, I want to accept a request I agree with [and accept that offered p
 
 **Have done by October 29, 2016**
 
-_**US 02.01.01 **_  
+_**US 02.01.01**_  
 _As a rider or driver, I want to see the status of a request that I am involved in_
 - User feedback: users should be able to see what happens when they ‘do something’
 - Successful apps are those with instant user feedback
 
-_**US 01.02.01 **_  
+_**US 01.02.01**_  
 _As a rider, I want to see current requests I have open._
 - User feedback: the Rider should be able to see that the request was successful
 - Requests should be added to a ListView of Requests
 
-_**US 05.02.01 **_  
+_**US 05.02.01**_  
 _As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations._  
 - User feedback:  the Driver should be able to see that accepted requests were successful
 
@@ -56,13 +56,13 @@ _As a driver, I want to view a list of things I have accepted that are pending, 
 _**US 03.02.01**_  
 _As a user, I want to edit the contact information in my profile._
 
-_**US 03.03.01  **_  
+_**US 03.03.01**_  
 _As a user, I want to, when a username is presented for a thing, retrieve and show its contact information._
 
-_**US 01.04.01 **_  
+_**US 01.04.01**_  
 _**As a rider, I want to cancel requests.**_
 
-_**US 01.06.01  **_  
+_**US 01.06.01**_  
 _As a rider, I want an estimate of a fair fare to offer to drivers._
 - Will be mathematically calculated by distance in kilometers.
 
