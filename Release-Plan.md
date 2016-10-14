@@ -28,7 +28,7 @@ _As a rider, I want to request rides between two locations._
 _**US 05.01.01**_  
 _As a driver, I want to accept a request I agree with [and accept that offered payment upon completion]._
 - Consequently, requests need to be accepted by drivers
-- The part in brackets is questionable; we require an algorithm that will calculate the price per distance in kilometers, of which we may need elastic search to be able to calculate the distance between two locations.
+- The part in brackets is questionable; we require an algorithm that will calculate the price per distance in kilometers, of which we may need some sort of library to assist with calculating the distance between two locations in Google Maps i.e. https://developers.google.com/maps/documentation/android-api/utility/
 - Those calculations can be implemented later; the main idea is that every request has the opportunity of being accepted by an available driver. Otherwise, what is the point of the app.
 
 
@@ -68,8 +68,7 @@ _**As a rider, I want to cancel requests.**_
 _**US 01.06.01**_  
 _As a rider, I want an estimate of a fair fare to offer to drivers._
 - Will be mathematically calculated by distance in kilometres.
-- Either the above, or use Google implemented API to render distance between locations.  
-https://developers.google.com/maps/documentation/android-api/utility/
+- Either the above, or use Google implemented API to render distance between locations (as stated in US 05.01.01)
 
 
 ## Have done by November 4, 2016
