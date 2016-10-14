@@ -8,7 +8,7 @@ The core of the application is for users to create and accept ride requests. The
 
     i.e. User Account Created --> Request Made --> Request Accepted
 
-- - - - _**Create User Account**_ - - - -
+_**Create User Account**_
 
 _**US 03.01.01**_
 _As a user, I want a profile with a unique username and my contact information._  
@@ -19,7 +19,7 @@ _**US 01.05.01**_
 _As a rider, I want to be able to phone or email the driver who accepted a request._  
 - When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
 
-- - - - _**Requests**_ - - - -
+_**Requests**_
 
 _**US 01.01.01**_  
 _As a rider, I want to request rides between two locations._
