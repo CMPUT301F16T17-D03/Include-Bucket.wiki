@@ -90,4 +90,25 @@ _**US 05.04.01**_
 _As a driver, I want to be notified if my ride offer was accepted._
 
 _**US 01.03.01**_  
-_As a rider, I want to be notified if my request is accepted._
+_As a rider, I want to be notified if my request is accepted._'
+
+
+## Deferred for Project Part 5
+
+_**US 08.03.01**_  
+_As a rider, I want to make requests that will be sent once I get connectivity again._  
+
+_**US 08.04.01**_  
+_As a driver, I want to accept requests that will be sent once I get connectivity again._  
+
+_**US 10.01.01**_  
+_As a rider, I want to specify a start and end geo locations on a map for a request._  
+
+_**US 10.02.01**_  
+_As a driver, I want to view start and end geo locations on a map for a request._  
+
+_**US 04.01.01**_  
+_As a driver, I want to browse and search for open requests by geo-location._  
+
+_**US 04.02.01**_  
+_As a driver, I want to browse and search for open requests by keyword._
