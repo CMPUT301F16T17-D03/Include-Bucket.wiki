@@ -2,7 +2,7 @@
 
 **Needed for Project Part 4: Due November 14, 2016**
 
-**Have done by October 28, 2016**
+### Have done by October 28, 2016
 
 The core of the application is for users to create and accept ride requests. Thereby, the first few user stories should be done first, as they constitute the simplest form of the application.
 
@@ -34,7 +34,7 @@ _As a driver, I want to accept a request I agree with [and accept that offered p
 - Those calculations can be implemented later; the main idea is that every request has the opportunity of being accepted by an available driver. Otherwise, what is the point of the app.
 
 
-**Have done by October 29, 2016**
+### Have done by October 29, 2016
 
 _**US 02.01.01**_  
 _As a rider or driver, I want to see the status of a request that I am involved in_
@@ -51,7 +51,7 @@ _As a driver, I want to view a list of things I have accepted that are pending, 
 - User feedback:  the Driver should be able to see that accepted requests were successful
 
 
-**Have done by October 30, 2016**
+### Have done by October 30, 2016
 		
 _**US 03.02.01**_  
 _As a user, I want to edit the contact information in my profile._
@@ -65,5 +65,3 @@ _**As a rider, I want to cancel requests.**_
 _**US 01.06.01**_  
 _As a rider, I want an estimate of a fair fare to offer to drivers._
 - Will be mathematically calculated by distance in kilometers.
-
-
