@@ -85,7 +85,7 @@ _As a rider, I want an estimate of a fair fare to offer to drivers._
 
 ### Acceptance and Confirmation
 
-## Have done by November 10, 2016
+## Have done by November 8, 2016
 
 _**US 01.08.01**_  
 _As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously._
@@ -96,11 +96,17 @@ _As a rider, I want to confirm the completion of a request and enable payment._
 _**US 05.03.01**_  
 _As a driver, I want to see if my acceptance was accepted._  
 
+
+## Have done by November 10, 2016
+
 _**US 05.04.01**_  
 _As a driver, I want to be notified if my ride offer was accepted._
+- This can be a dialog box that appears at the top of the display
+- Our real app should communicate acceptance notifications through an online connection; what server are we going to use, and how are we going to incorporate in into our code?
 
 _**US 01.03.01**_  
-_As a rider, I want to be notified if my request is accepted._'
+_As a rider, I want to be notified if my request is accepted._   
+- As in US 05.04.01
 
 
 ## Deferred for Project Part 5
