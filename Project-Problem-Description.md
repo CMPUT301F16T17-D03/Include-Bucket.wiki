@@ -445,7 +445,7 @@ Open Issues: None
 
 ## Status
 
-**_US 02.01.01_**
+**_UC 02.01.01_**
 
 Title: SeeStatus
 
@@ -482,7 +482,7 @@ Open Issues: None
 
 ## User profile
 
-**_US 03.01.01_**
+**_UC 03.01.01_**
 
 Title: MakeProfile
 
@@ -520,7 +520,7 @@ Open Issues:
 
 
 
-**_US 03.02.01_**
+**_UC 03.02.01_**
 
 Title: EditContactInfo
 
@@ -563,7 +563,7 @@ Open Issues: None
 
 
 
-**_US 03.03.01_**
+**_UC 03.03.01_**
 
 Title: ShowContactInfo
 
@@ -607,7 +607,7 @@ Open Issues: None
 
 ## Searching
 
-**_US 04.01.01_**
+**_UC 04.01.01_**
 
 Title: BrowseAndSearchOpenRequests
 
@@ -644,7 +644,7 @@ Notes: None
 Open Issues: None
 
 
-**_US 04.02.01_**
+**_UC 04.02.01_**
 
 Title: BrowseAndSearchByKeyword
 
@@ -726,7 +726,7 @@ Notes: This was split into AcceptRequest and AcceptPayment instead of both at th
 
 Open Issues: None
 
-**_US 05.01.02_** THIS COULD PROBABLY BE TWO
+**_UC 05.01.02_** THIS COULD PROBABLY BE TWO
 
 Title: AcceptPayment
 
@@ -813,7 +813,7 @@ Open Issues:
 
 
 
-**_US 05.03.01_**
+**_UC 05.03.01_**
 
 Title:  AcceptanceAccepted
 
@@ -855,7 +855,7 @@ Open Issues:
 
 
 
-**_US 05.04.01_**
+**_UC 05.04.01_**
 
 Title: NotifyAcceptance
 
@@ -894,7 +894,7 @@ Open Issues: None
 
 ## Offline behavior
 
-**_US 08.01.01_**
+**_UC 08.01.01_**
 
 Title: SeeAcceptedRequestsOffline
 
@@ -930,7 +930,7 @@ Open Issues:
 
 
 
-**_US 08.02.01_**
+**_UC 08.02.01_**
 
 Title: SeeRequestsOffline
 
@@ -966,7 +966,7 @@ Open Issues:
 
 
 
-**_US 08.03.01_**
+**_UC 08.03.01_**
 
 Title: MakeRequestOffline
 
@@ -1003,7 +1003,7 @@ Open Issues:
 
 
 
-**_US 08.04.01_**
+**_UC 08.04.01_**
 
 Title: AcceptRequestOffline
 
@@ -1045,7 +1045,7 @@ Open Issues:
 
 ## Location
 
-**_US 10.01.01_**  As a rider, I want to specify a start and end geo locations on a map for a request.
+**_UC 10.01.01_**  As a rider, I want to specify a start and end geo locations on a map for a request.
 
 Title: SpecifyStartAndEnd
 
@@ -1087,7 +1087,7 @@ Open Issues:
 
 
 
-**_US 10.02.01 _**(added 2016-02-29)
+**_UC 10.02.01 _**(added 2016-02-29)
 
 Title: ViewStartAndEnd
 
