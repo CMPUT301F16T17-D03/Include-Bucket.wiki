@@ -29,7 +29,7 @@ _**US 05.01.01**_
 _As a driver, I want to accept a request I agree with [and accept that offered payment upon completion]._
 - Consequently, requests need to be accepted by drivers
 - The part in brackets is questionable; we require an algorithm that will calculate the price per distance in kilometers, of which we may need some sort of library to assist with calculating the distance between two locations in Google Maps https://developers.google.com/maps/documentation/android-api/utility/
-- Those calculations can be implemented later; the main idea is that every request has the opportunity of being accepted by an available driver. Otherwise, what is the point of the app.
+- Those calculations can be implemented later; the main idea is that every request has the opportunity of being accepted by an available driver. To start, we could hard code a distance (km).
 
 
 ## Have done by November 1, 2016
