@@ -2,8 +2,14 @@
 Add Robotium license, if it has one.
 
 Glossary:
-User- A person using the Application as either a Rider or a Driver, upon creation of an account.
-
+User- 
+noun
+noun: user; plural noun: users
+    1.
+    a person who uses or operates something.
+    "the user should press return and a message will be displayed"
+-Defined from Google
+(A person using the Application as either a Rider or a Driver, upon creation of an account.)
 
 ----
 
