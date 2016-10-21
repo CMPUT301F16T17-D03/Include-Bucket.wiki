@@ -1,5 +1,9 @@
 Getting the project
 ---
+
+0: file> settings >appearance and behaviour > system settings > android SDK> install android 7.0. 
+    Google maps won't work in lesser versions.
+
 1: get to the Android studio spashpage
 
 2: Choose "Check out Project From Version Control" > Github 
