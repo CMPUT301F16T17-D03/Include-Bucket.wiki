@@ -30,3 +30,13 @@ https://source.android.com/source/licenses.html
 
 Robotium License:
 https://github.com/RobotiumTech/robotium/blob/master/LICENSE
+
+----
+Competing/Similar Products:
+
+Uber:
+https://www.uber.com/en-CA/
+
+TappCar (Calgary and Edmonton):
+http://www.tappcar.com/
+
