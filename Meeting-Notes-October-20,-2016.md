@@ -1,13 +1,12 @@
 Meeting 3: October 20, 2016
 
-At today’s meeting:
-—————————
+At today’s meeting:  
+
 Maggie
 D’Arcy
 Lane
 Joshua
 Michelle
-—————————
 
 Passwords:
 	Not required
