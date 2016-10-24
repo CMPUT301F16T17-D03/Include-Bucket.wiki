@@ -1,0 +1,49 @@
+Meeting 3: October 20, 2016
+
+At today’s meeting:  
+
+Maggie  
+D’Arcy  
+Lane  
+Joshua  
+Michelle
+
+Passwords:  
+Not required  
+Cryptography is unnecessary for this sketchy app
+
+Learn how to use the command line when editing files on Github.  
+rebase (to help with learning how Git works)
+
+Mockup UI from Part 2:  
+- Add comments to the diagram describing what each ‘red line’ means
+
+Testing:  
+Test driven development:  
+- write tests that aren’t going to pass with things that haven’t been implemented.  
+- e.g. tests with Notifications of Requests:  
+- test what triggers the notification  
+- e.g. elastic search:  
+- query method is empty  
+- write test whether it is empty or not.  
+- essentially try to write tests on things that have not been implemented yet.  
+- you must test for functionality —> what does your app need to complete.  
+
+UML Class Diagrams:  
+    - Activity in relation to Other classes  
+
+MVC  
+    - Model classes should have the views  
+    - Actions in the activity will call the controller class  
+    - Controller will get those actions, then send that to the model  
+    - Controller classes needed:  
+        - Connect to elastic search, calculate distance, prices for each request, etc.  
+  
+        - Singleton Pattern:  
+            Static Classes  
+            - Global data  
+            - One big static model class with everything in it, OR have each class being a static class on its own.  
+            - Important because each activity is being destroyed by android all the time.  
+            - Want static class being consistent the entire time  
+  
+            - As far as buttons, include only the ones that are important.
