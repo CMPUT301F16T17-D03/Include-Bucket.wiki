@@ -1,1 +1,1 @@
-[[images/Project3ClassDiagramERD.png]]
+[[Images/Project3ClassDiagramERD.png]]
