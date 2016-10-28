@@ -1,4 +1,34 @@
-Meeting 3: October 20, 2016
+## Meeting 4: October 27, 2016:
+
+Attendance:
+    Lane
+    Maggie
+    D’Arcy
+    Duncan
+    Joshua
+    Michelle
+
+- Have views connected to model-end controller
+
+UML Diagram (feedback):
+- UserAccount and UberRequest classes should be broken down into smaller classes
+    - Need another class for Elastic Search
+
+Release Plan (by October 30, 2016):
+- US 05.01.01 (accepting) requires elastic search, but test cases on this would be helpful
+    Git tips:
+    - pull from the master branch before you start working on something (to pull someone else’s work)
+
+Project Tasks:
+- Michelle: Login/Create Account Activity/Elastic Search
+- Joshua: Elastic Search
+- D’Arcy: Documentation
+- Duncan: Test Cases (Robotium)
+- Maggie: Documentation (comments in headers of each class, update release plan, etc.)
+- Lane: xml files (UI Design)
+
+
+## Meeting 3: October 20, 2016
 
 At today’s meeting:  
 
