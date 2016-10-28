@@ -1,12 +1,6 @@
 ## Meeting 4: October 27, 2016:
 
-Attendance:
-    Lane
-    Maggie
-    D’Arcy
-    Duncan
-    Joshua
-    Michelle
+Attendance: Lane, Maggie, D’Arcy, Duncan, Joshua, Michelle
 
 - Have views connected to model-end controller
 
