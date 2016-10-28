@@ -16,9 +16,8 @@ Release Plan (by October 30, 2016):
 Project Tasks:
 - Michelle: Login/Create Account Activity/Elastic Search
 - Joshua: Elastic Search
-- D’Arcy: Documentation
 - Duncan: Test Cases (Robotium)
-- Maggie: Documentation (comments in headers of each class, update release plan, etc.)
+- D'Arcy/Maggie: Documentation (comments in headers of each class, update release plan, etc.)
 - Lane: xml files (UI Design)
 
 
