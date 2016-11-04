@@ -11,13 +11,13 @@ Documentation:
 
 Offline stuff: Saving/loading files using GSON  
 
-Tasks:
-D’Arcy: Maps
-Maggie: Documentation
-Duncan: Tests (robotium)
-Lane: xml files
-Michelle: Login/Register, Elasticsearch—>requests
-Joshua: Elasticsearch
+Tasks:  
+D’Arcy: Maps  
+Maggie: Documentation  
+Duncan: Tests (robotium)  
+Lane: xml files  
+Michelle: Login/Register, Elasticsearch—>requests  
+Joshua: Elasticsearch  
 
 ## Meeting 4: October 27, 2016:
 
