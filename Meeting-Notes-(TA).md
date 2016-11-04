@@ -1,3 +1,24 @@
+## Meeting 4: November 3, 2016  
+
+At meeting: Lane Scobie, Duncan Prance, Joshua Yeung, D’Arcy Hamilt, Maggie Orlick, Michelle Tagarino  
+
+Documentation:
+- Classes rewrite comments so it is all in Java docs
+- Classes that do not have more than two lines do not require comments
+- Consistency among code for code quality  
+
+(Reuse Statements in Marking Rubric) Refers to code references, licenses, etc.  
+
+Offline stuff: Saving/loading files using GSON  
+
+Tasks:
+D’Arcy: Maps
+Maggie: Documentation
+Duncan: Tests (robotium)
+Lane: xml files
+Michelle: Login/Register, Elasticsearch—>requests
+Joshua: Elasticsearch
+
 ## Meeting 4: October 27, 2016:
 
 Attendance: Lane, Maggie, D’Arcy, Duncan, Joshua, Michelle
