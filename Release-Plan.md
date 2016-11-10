@@ -106,7 +106,7 @@ _As a driver, I want to be notified if my ride offer was accepted._
 
 _**US 01.03.01**_  
 _As a rider, I want to be notified if my request is accepted._   
--Create a dialog box at the top of the screen. 
+- Create a dialog box at the top of the screen. 
 - When ride offer is accepted, the rider can see at the top of the screen a change in ride status in the dialog box. The rider will see a message "ride offer accepted".
 - As in US 05.04.01
 
