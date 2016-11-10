@@ -111,29 +111,38 @@ _As a rider, I want to be notified if my request is accepted._
 - As in US 05.04.01
 
 
-_**Elastic Search**_  
-- Create the login framework using elastic search. The user should be able to create a username email and password. The username and password should be stored via elastic search.
+_**UC 03.01.01**_  
+_ Create the login framework using elastic search. The user should be able to create a username email and password. The username and password should be stored via elastic search.
 - When the user logs in with the username, using elastic search, the username and password should already exist, else the user will be prompted with an error message that the username and password doesn't exist.
 
 ## Deferred for Project Part 5
 
+
+_**UC 10.01.01**_  
+_In the SpecifyStartAndEnd activity, create input boxes for start location coordinates and end coordinates._
+-App converts coordinates to text
+-If the location does not correspond to an actual location, the user receives an error message prompt.
+
 _**US 08.03.01**_  
 _As a rider, I want to make requests that will be sent once I get connectivity again._  
-- The code base prototype does not need to function through an online connection yet; this can wait.
+-Functions the same with as online requests, except that the request information is not stored in elastic search but in shared preferences.
 
 _**US 08.04.01**_  
 _As a driver, I want to accept requests that will be sent once I get connectivity again._  
 - As above.
 
 _**US 04.01.01**_  
-_As a driver, I want to browse and search for open requests by geo-location._  
-- Before implementing this we have to get familiar with elastic search.
+_Driver enters in desired coordinates and desired radius. App converts coordinates to text._
+-App searches through elastic search open requests for requests meeting the desired coordinates description and retrieves the requests. Requests are displayed to the driver in a list.
+-The driver can select a request in the list for more information.
 
 _**US 04.02.01**_  
 _As a driver, I want to browse and search for open requests by keyword._
-- As above.
+-Driver prompted to enter in keyword.
+-App searches through elastic search for requests with the keyword. If request contains keyword, retrieve the request info.
+-Displays for the driver a list of the retrieved requests allowing the user to select them for more information.
 
 _**US 01.05.01**_  
 _As a rider, I want to be able to phone or email the driver who accepted a request._  
 - When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
-- We should first determine whether we actually want our app to send real emails and make real phone calls. Does this mean we need some form of emailing system on the server to function properly? What are the connectivity requirements to make real calls?
+-For example, when the driver accepts the riders ride request, the rider will be able to view the driver contact information. To do this, the name, and contact information for the driver will be retrieved from elastic search and displayed to the user.
