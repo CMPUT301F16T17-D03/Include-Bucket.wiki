@@ -120,29 +120,29 @@ _ Create the login framework using elastic search. The user should be able to cr
 
 _**UC 10.01.01**_  
 _In the SpecifyStartAndEnd activity, create input boxes for start location coordinates and end coordinates._
--App converts coordinates to text
--If the location does not correspond to an actual location, the user receives an error message prompt.
+- App converts coordinates to text
+- If the location does not correspond to an actual location, the user receives an error message prompt.
 
 _**US 08.03.01**_  
 _As a rider, I want to make requests that will be sent once I get connectivity again._  
--Functions the same with as online requests, except that the request information is not stored in elastic search but in shared preferences.
+- Functions the same with as online requests, except that the request information is not stored in elastic search but in shared preferences.
 
 _**US 08.04.01**_  
 _As a driver, I want to accept requests that will be sent once I get connectivity again._  
--As above.
+- As above.
 
 _**US 04.01.01**_  
 _Driver enters in desired coordinates and desired radius. App converts coordinates to text._
--App searches through elastic search open requests for requests meeting the desired coordinates description and retrieves the requests. Requests are displayed to the driver in a list.
--The driver can select a request in the list for more information.
+- App searches through elastic search open requests for requests meeting the desired coordinates description and retrieves the requests. Requests are displayed to the driver in a list.
+- The driver can select a request in the list for more information.
 
 _**US 04.02.01**_  
 _As a driver, I want to browse and search for open requests by keyword._
--Driver prompted to enter in keyword.
--App searches through elastic search for requests with the keyword. If request contains keyword, retrieve the request info.
--Displays for the driver a list of the retrieved requests allowing the user to select them for more information.
+- Driver prompted to enter in keyword.
+- App searches through elastic search for requests with the keyword. If request contains keyword, retrieve the request info.
+- Displays for the driver a list of the retrieved requests allowing the user to select them for more information.
 
 _**US 01.05.01**_  
 _As a rider, I want to be able to phone or email the driver who accepted a request._  
--When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
--For example, when the driver accepts the riders ride request, the rider will be able to view the driver contact information. To do this, the name, and contact information for the driver will be retrieved from elastic search and displayed to the user.
+- When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
+- For example, when the driver accepts the riders ride request, the rider will be able to view the driver contact information. To do this, the name, and contact information for the driver will be retrieved from elastic search and displayed to the user.
