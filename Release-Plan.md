@@ -97,17 +97,23 @@ _**US 05.03.01**_
 _As a driver, I want to see if my acceptance was accepted._  
 
 
-## Have done by November 10, 2016
+## Have done by November 13, 2016
 
 _**US 05.04.01**_  
 _As a driver, I want to be notified if my ride offer was accepted._
-- This can be a dialog box that appears at the top of the display
-- Our real app should communicate acceptance notifications through an online connection; what server are we going to use, and how are we going to incorporate in into our code?
+- Create a dialog box at the top of the display.
+- When ride offer is accepted, the driver can see at the top of the screen a change in ride status in the dialog box. The driver will see a message "ride offer accepted".
 
 _**US 01.03.01**_  
 _As a rider, I want to be notified if my request is accepted._   
+-Create a dialog box at the top of the screen. 
+- When ride offer is accepted, the rider can see at the top of the screen a change in ride status in the dialog box. The rider will see a message "ride offer accepted".
 - As in US 05.04.01
 
+
+_**Elastic Search**_  
+- Create the login framework using elastic search. The user should be able to create a username email and password. The username and password should be stored via elastic search.
+- When the user logs in with the username, using elastic search, the username and password should already exist, else the user will be prompted with an error message that the username and password doesn't exist.
 
 ## Deferred for Project Part 5
 
