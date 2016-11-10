@@ -112,7 +112,7 @@ _As a rider, I want to be notified if my request is accepted._
 
 
 _**UC 03.01.01**_  
-_Create the login framework using elastic search. The user should be able to create a username email and password. The username and password should be stored via elastic search.
+_Create the login framework using elastic search. The user should be able to create a username email and password. The username and password should be stored via elastic search._
 - When the user logs in with the username, using elastic search, the username and password should already exist, else the user will be prompted with an error message that the username and password doesn't exist.
 
 ## Deferred for Project Part 5
