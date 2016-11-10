@@ -112,14 +112,16 @@ _As a rider, I want to be notified if my request is accepted._
 
 
 _**UC 03.01.01**_  
-_Create the login framework using elastic search. The user should be able to create a username email and password. The username and password should be stored via elastic search._
+_As a user, I want to be able create a an account, and login to the app_
+- Create the login framework using elastic search. The user should be able to create a username email and password. The username and password should be stored via elastic search.
 - When the user logs in with the username, using elastic search, the username and password should already exist, else the user will be prompted with an error message that the username and password doesn't exist.
 
 ## Deferred for Project Part 5
 
 
 _**UC 10.01.01**_  
-_In the SpecifyStartAndEnd activity, create input boxes for start location coordinates and end coordinates._
+_As a rider, I want to be able to specify ride request start and end locations_
+- In the SpecifyStartAndEnd activity, create input boxes for start location coordinates and end coordinates.
 - App converts coordinates to text
 - If the location does not correspond to an actual location, the user receives an error message prompt.
 
@@ -132,7 +134,8 @@ _As a driver, I want to accept requests that will be sent once I get connectivit
 - As above.
 
 _**US 04.01.01**_  
-_Driver enters in desired coordinates and desired radius. App converts coordinates to text._
+_As a driver, I want to be able to search for open requests within a desired geographical radius_
+- Driver enters in desired coordinates and desired radius. App converts coordinates to text.
 - App searches through elastic search open requests for requests meeting the desired coordinates description and retrieves the requests. Requests are displayed to the driver in a list.
 - The driver can select a request in the list for more information.
 
