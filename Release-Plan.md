@@ -131,7 +131,7 @@ _As a rider, I want to make requests that will be sent once I get connectivity a
 
 _**US 08.04.01**_  
 _As a driver, I want to accept requests that will be sent once I get connectivity again._  
-- As above.
+- Once connectivity is established, if the rider still has an open ride request in elastic search, the rider receives a message saying ride requested. The rider request is no longer marked open.
 
 _**US 04.01.01**_  
 _As a driver, I want to be able to search for open requests within a desired geographical radius_
