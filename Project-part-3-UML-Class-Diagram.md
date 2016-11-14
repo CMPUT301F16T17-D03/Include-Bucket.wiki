@@ -1,1 +1,1 @@
-![UML](http://imgur.com/yTvsdsS)
+![UML](http://i.imgur.com/yTvsdsS.jpg)
