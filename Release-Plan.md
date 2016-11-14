@@ -1,6 +1,6 @@
 _**Needed for Project Part 4: Due November 14, 2016**_
 
-## Have done by October 30, 2016
+## Have done by October 30, 2016 -- Done
 
 The core of the application is for users to create and accept ride requests. Thereby, the first few user stories should be done first, as they constitute the simplest form of the application.
 
@@ -23,19 +23,19 @@ _As a rider, I want to request rides between two locations._
 - This story is important
 
 
-## Have done by November 1, 2016
+## Have done by November 1, 2016 -- Done
 
 _**US 01.02.01**_  
 _As a rider, I want to see current requests I have open._
 - User feedback: the Rider should be able to see that the request created was successful
 - Requests should be added to a ListView of Requests
 
-## Have done by November 5, 2016
+## Have done by November 5, 2016 -- Done
 
 _**US 03.02.01**_  
 _As a user, I want to edit the contact information in my profile._
 
-## Have done by November 6, 2016  
+## Have done by November 6, 2016 -- Done
 
 _**US 10.01.01**_  
 _As a rider, I want to specify a start and end geo locations on a map for a request._  
@@ -47,7 +47,7 @@ _As a rider, I want an estimate of a fair fare to offer to drivers._
 - Will be mathematically calculated by distance in kilometres.
 - Use Google implemented API to render distance between locations (as stated in US 05.01.01)  
 
-## Have done by November 13, 2016
+## Have done by November 13, 2016 -- Done
 
 
 _**UC 03.01.01**_  
