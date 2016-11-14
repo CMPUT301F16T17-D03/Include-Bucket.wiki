@@ -35,10 +35,6 @@ _As a rider, I want to see current requests I have open._
 _**US 03.02.01**_  
 _As a user, I want to edit the contact information in my profile._
 
-_**US 01.04.01**_  
-_As a rider, I want to cancel requests._
-
-
 ## Have done by November 6, 2016  
 
 _**US 10.01.01**_  
@@ -142,4 +138,7 @@ _As a rider, I want to confirm the completion of a request and enable payment._
 
 _**US 05.03.01**_  
 _As a driver, I want to see if my acceptance was accepted._  
+
+_**US 01.04.01**_  
+_As a rider, I want to cancel requests._
 
