@@ -68,13 +68,13 @@ _As a driver, I want to browse and search for open requests by keyword._
 - Displays for the driver a list of the retrieved requests allowing the user to select them for more information.
 
 
+_**US 01.04.01**_  
+_As a rider, I want to cancel requests._
+
 
 # Deferred for Project Part 5
 
 ## Have done by November 17, 2016
-
-_**US 01.04.01**_  
-_As a rider, I want to cancel requests._
 
 _**US 01.05.01**_  
 _As a rider, I want to be able to phone or email the driver who accepted a request._  
