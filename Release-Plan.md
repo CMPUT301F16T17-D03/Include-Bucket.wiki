@@ -13,9 +13,6 @@ _As a user, I want a profile with a unique username and my contact information._
 - The first thing a user sees is the Login/Create Account activity
 - Without a User account, the application cannot be used
 
-_**US 03.03.01**_  
-_As a user, I want to, when a username is presented for a thing, retrieve and show its contact information._
-- When a user creates an account, name and contact information should be entered; this same contact information will be used for retrieval/display.
 
 ### Requests
 
@@ -25,38 +22,13 @@ _As a rider, I want to request rides between two locations._
 - If there are no requests, what is the point of the application?
 - This story is important
 
-_**US 05.01.01**_  
-_As a driver, I want to accept a request I agree with [and accept that offered payment upon completion]._
-- Consequently, requests need to be accepted by drivers
-- The part in brackets is questionable; we require an algorithm that will calculate the price per distance in kilometers, of which we may need some sort of library to assist with calculating the distance between two locations in Google Maps https://developers.google.com/maps/documentation/android-api/utility/
-- Those calculations can be implemented later; the main idea is that every request has the opportunity of being accepted by an available driver. To start, we could hard code a distance (km).
-
 
 ## Have done by November 1, 2016
-
-_**US 02.01.01**_  
-_As a rider or driver, I want to see the status of a request that I am involved in._
-- User feedback: users should be able to see what happens when they ‘do something’
-- Successful apps are those with instant user feedback
 
 _**US 01.02.01**_  
 _As a rider, I want to see current requests I have open._
 - User feedback: the Rider should be able to see that the request created was successful
 - Requests should be added to a ListView of Requests
-
-_**US 08.02.01**_  
-_As a rider, I want to see requests that I have made while offline._
-
-
-## Have done by November 3, 2016
-
-_**US 05.02.01**_  
-_As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations._  
-- User feedback:  the Driver should be able to see that accepted requests were successful  
-
-_**US 08.01.01**_  
-_As a driver, I want to see requests that I already accepted while offline._
-
 
 ## Have done by November 5, 2016
 
@@ -82,22 +54,22 @@ _As a rider, I want an estimate of a fair fare to offer to drivers._
 - Will be mathematically calculated by distance in kilometres.
 - Use Google implemented API to render distance between locations (as stated in US 05.01.01)  
 
-
-### Acceptance and Confirmation
-
-## Have done by November 8, 2016
-
-_**US 01.08.01**_  
-_As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously._
-
-_**US 01.07.01**_  
-_As a rider, I want to confirm the completion of a request and enable payment._
-
-_**US 05.03.01**_  
-_As a driver, I want to see if my acceptance was accepted._  
-
-
 ## Have done by November 13, 2016
+
+
+_**UC 03.01.01**_  
+_As a user, I want to be able create a an account, and login to the app_
+- Create the login framework using elastic search. The user should be able to create a username email and password. The username and password should be stored via elastic search.
+- When the user logs in with the username, using elastic search, the username and password should already exist, else the user will be prompted with an error message that the username and password doesn't exist.
+
+_**UC 10.01.01**_  
+_As a rider, I want to be able to specify ride request start and end locations_
+- In the SpecifyStartAndEnd activity, create input boxes for start location coordinates and end coordinates.
+- App converts coordinates to text
+- If the location does not correspond to an actual location, the user receives an error message prompt.
+
+
+## Deferred for Project Part 5
 
 _**US 05.04.01**_  
 _As a driver, I want to be notified if my ride offer was accepted._
@@ -109,21 +81,6 @@ _As a rider, I want to be notified if my request is accepted._
 - Create a dialog box at the top of the screen. 
 - When ride offer is accepted, the rider can see at the top of the screen a change in ride status in the dialog box. The rider will see a message "ride offer accepted".
 - As in US 05.04.01
-
-
-_**UC 03.01.01**_  
-_As a user, I want to be able create a an account, and login to the app_
-- Create the login framework using elastic search. The user should be able to create a username email and password. The username and password should be stored via elastic search.
-- When the user logs in with the username, using elastic search, the username and password should already exist, else the user will be prompted with an error message that the username and password doesn't exist.
-
-## Deferred for Project Part 5
-
-
-_**UC 10.01.01**_  
-_As a rider, I want to be able to specify ride request start and end locations_
-- In the SpecifyStartAndEnd activity, create input boxes for start location coordinates and end coordinates.
-- App converts coordinates to text
-- If the location does not correspond to an actual location, the user receives an error message prompt.
 
 _**US 08.03.01**_  
 _As a rider, I want to make requests that will be sent once I get connectivity again._  
@@ -149,3 +106,40 @@ _**US 01.05.01**_
 _As a rider, I want to be able to phone or email the driver who accepted a request._  
 - When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
 - For example, when the driver accepts the riders ride request, the rider will be able to view the driver contact information. To do this, the name, and contact information for the driver will be retrieved from elastic search and displayed to the user.
+
+_**US 03.03.01**_  
+_As a user, I want to, when a username is presented for a thing, retrieve and show its contact information._
+- When a user creates an account, name and contact information should be entered; this same contact information will be used for retrieval/display.
+
+_**US 05.01.01**_  
+_As a driver, I want to accept a request I agree with [and accept that offered payment upon completion]._
+- Consequently, requests need to be accepted by drivers
+- The part in brackets is questionable; we require an algorithm that will calculate the price per distance in kilometers, of which we may need some sort of library to assist with calculating the distance between two locations in Google Maps https://developers.google.com/maps/documentation/android-api/utility/
+- Those calculations can be implemented later; the main idea is that every request has the opportunity of being accepted by an available driver. To start, we could hard code a distance (km).
+
+
+_**US 02.01.01**_  
+_As a rider or driver, I want to see the status of a request that I am involved in._
+- User feedback: users should be able to see what happens when they ‘do something’
+- Successful apps are those with instant user feedback
+
+
+_**US 08.02.01**_  
+_As a rider, I want to see requests that I have made while offline.
+
+_**US 05.02.01**_  
+_As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations._  
+- User feedback:  the Driver should be able to see that accepted requests were successful  
+
+_**US 08.01.01**_  
+_As a driver, I want to see requests that I already accepted while offline._
+
+_**US 01.08.01**_  
+_As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously._
+
+_**US 01.07.01**_  
+_As a rider, I want to confirm the completion of a request and enable payment._
+
+_**US 05.03.01**_  
+_As a driver, I want to see if my acceptance was accepted._  
+
