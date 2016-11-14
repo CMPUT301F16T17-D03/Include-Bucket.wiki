@@ -61,6 +61,13 @@ _As a rider, I want to be able to specify ride request start and end locations_
 - App converts coordinates to text
 - If the location does not correspond to an actual location, the user receives an error message prompt.
 
+_**US 04.02.01**_  
+_As a driver, I want to browse and search for open requests by keyword._
+- Driver prompted to enter in keyword.
+- App searches through elastic search for requests with the keyword. If request contains keyword, retrieve the request info.
+- Displays for the driver a list of the retrieved requests allowing the user to select them for more information.
+
+
 
 # Deferred for Project Part 5
 
@@ -88,12 +95,6 @@ _As a driver, I want to be able to search for open requests within a desired geo
 - Driver enters in desired coordinates and desired radius. App converts coordinates to text.
 - App searches through elastic search open requests for requests meeting the desired coordinates description and retrieves the requests. Requests are displayed to the driver in a list.
 - The driver can select a request in the list for more information.
-
-_**US 04.02.01**_  
-_As a driver, I want to browse and search for open requests by keyword._
-- Driver prompted to enter in keyword.
-- App searches through elastic search for requests with the keyword. If request contains keyword, retrieve the request info.
-- Displays for the driver a list of the retrieved requests allowing the user to select them for more information.
 
 _**US 01.05.01**_  
 _As a rider, I want to be able to phone or email the driver who accepted a request._  
