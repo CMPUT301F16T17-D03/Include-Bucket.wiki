@@ -69,7 +69,7 @@ _As a rider, I want to be able to specify ride request start and end locations_
 - If the location does not correspond to an actual location, the user receives an error message prompt.
 
 
-## Deferred for Project Part 5
+# Deferred for Project Part 5
 
 _**US 05.04.01**_  
 _As a driver, I want to be notified if my ride offer was accepted._
