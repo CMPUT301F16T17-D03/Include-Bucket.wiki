@@ -70,11 +70,16 @@ _As a driver, I want to browse and search for open requests by keyword._
 
 _**US 01.04.01**_  
 _As a rider, I want to cancel requests._
+(don't show up on list immediately but delete off elastic search)
 
 
 # Deferred for Project Part 5
 
 ## Have done by November 17, 2016
+
+_**US 01.04.01**_  
+_As a rider, I want to cancel requests._
+(delete off list immediately)
 
 _**US 01.05.01**_  
 _As a rider, I want to be able to phone or email the driver who accepted a request._  
