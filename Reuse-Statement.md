@@ -1,7 +1,7 @@
 
 Maps for Geolocations:
 https://github.com/MKergall/osmbonuspack
-Used tutorials. 
+Used tutorials. DATE?? do we need dates?
 
 Requesting permissions:
 SOME URL IDK DARCY?????
