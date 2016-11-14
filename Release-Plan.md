@@ -41,9 +41,6 @@ _**US 10.01.01**_
 _As a rider, I want to specify a start and end geo locations on a map for a request._  
 - Android's website (specified in the link above under US 05.01.01) should provide us the details that will help us understand how to translate addresses to geo locations on a map.
 
-_**US 10.02.01**_  
-_As a driver, I want to view start and end geo locations on a map for a request._  
-- As above
 
 _**US 01.06.01**_  
 _As a rider, I want an estimate of a fair fare to offer to drivers._
@@ -141,4 +138,7 @@ _As a driver, I want to see if my acceptance was accepted._
 
 _**US 01.04.01**_  
 _As a rider, I want to cancel requests._
+
+_**US 10.02.01**_  
+_As a driver, I want to view start and end geo locations on a map for a request._  
 
