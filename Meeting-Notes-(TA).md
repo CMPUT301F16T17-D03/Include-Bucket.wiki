@@ -1,3 +1,18 @@
+## Meeting 5: November 17, 2016
+everyone present :+1: 
+
+demo in front of everyone :(
+new requirements -make use cases 
+contact- opens new app (doesn't actually make phone call)
+
+Tasks:
+-addresses: D'arcy
+-offline: Michelle
+-accept request: Lane
+-moar tests: Duncan
+-release plan/uml/docs/stuff: Joshua
+-video: Maggie
+
 ## Meeting 4: November 3, 2016  
 
 At meeting: Lane Scobie, Duncan Prance, Joshua Yeung, D’Arcy Hamilt, Maggie Orlick, Michelle Tagarino  
