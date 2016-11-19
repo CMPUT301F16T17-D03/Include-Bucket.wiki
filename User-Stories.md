@@ -73,7 +73,7 @@ As a driver, I should be able filter request searches by price per KM and price.
 **_US 04.04.01_** (added 2016-11-14)
 As a driver, I should be able to see the addresses of the requests.
 
-**_US 04.05.01 _**(added 2016-11-14)
+**_US 04.05.01_** (added 2016-11-14)
 As a driver, I should be able to search by address or nearby an address.
 
 ## Accepting
