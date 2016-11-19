@@ -456,7 +456,42 @@ Related Artifacts: US 03.03.01
 Notes: Not all profile information may be shown, but relevant information to the request/accept system would be
 
 Open Issues: None
-Searching
+
+## **_US 03.04.01 _**(added 2016-11-14)
+As a driver, in my profile I can provide details about the vehicle I drive.
+
+Title: ProvideCarInfo
+
+Actor(s): User
+
+Goal: Enter information about their vehicle. 
+
+Trigger: User selects add vehicle info option
+
+Precondition: User has a profile and is on view profile screen
+
+Postcondition: User profile has information about their car.
+
+Basic Flow:  
+1. User selects edit profile option  
+2. System shows edit profile screen
+3. User enters information about their car in the car information field and selects save option
+4. System saves car information for the user. 
+
+Exceptions:  
+None. 
+
+Qualities: System loads information in under 3 seconds.
+
+Constraints: User must have a profile
+
+Includes: None
+
+Extends: EditProfile
+
+Related Artifacts: US 03.04.01
+
+###Searching
 
 
 
