@@ -278,7 +278,6 @@ Postcondition: Request is accepted and other acceptances are gone.
 
 Basic Flow:  
 1. Rider selects 'Accept'
-
 2. Request is updated and other acceptances disappear, if they exist.
 
 Exceptions:  
@@ -314,7 +313,6 @@ Postcondition: Rider sees driver's vehicle details. .
 
 Basic Flow:  
 1. Rider selects view vehicle details option. 
-
 2. Rider sees vehicle details for a driver's car. 
 
 Exceptions:  
@@ -352,8 +350,7 @@ Precondition: A request exists and a driver has accepted it
 Postcondition: Rider sees rating summary for a driver
 
 Basic Flow:  
-1. Rider selects view ratings option on a driver
-
+1. Rider selects view ratings option on a driver 
 2. Rider sees rating summary for a driver that accepted the request
 
 Exceptions:  
