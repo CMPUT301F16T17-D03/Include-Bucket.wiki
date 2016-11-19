@@ -312,9 +312,10 @@ Precondition: A request exists and both rider and driver have accepted it
 Postcondition: Rider sees driver's vehicle details. .
 
 Basic Flow:  
-1. Rider selects view vehicle details option. 
 
-2. Rider sees vehicle details for a driver's car. 
+1. Rider selects view vehicle details option.  
+2. Rider sees vehicle details for a driver's car.  
+ 
 
 Exceptions:  
 2. No car details for the driver. 
@@ -351,9 +352,9 @@ Precondition: A request exists and a driver has accepted it
 Postcondition: Rider sees rating summary for a driver
 
 Basic Flow:  
-1. Rider selects view ratings option on a driver 
 
-2. Rider sees rating summary for a driver that accepted the request
+1. Rider selects view ratings option on a driver   
+2. Rider sees rating summary for a driver that accepted the request  
 
 Exceptions:  
 2. No ratings
