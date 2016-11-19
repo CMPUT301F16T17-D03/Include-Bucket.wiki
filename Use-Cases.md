@@ -298,6 +298,125 @@ Notes: None
 
 Open Issues: None
 
+## **_UC 1.09.01_** (added 2016-11-14)
+
+Title: SeeVehicleDescription
+
+Actor(s): Rider
+
+Goal: Rider sees description of driver's vehicle
+
+Trigger: Rider selects view vehicle details option on an accepted request.
+
+Precondition: A request exists and both rider and driver have accepted it
+
+Postcondition: Rider sees driver's vehicle details. .
+
+Basic Flow:  
+1. Rider selects view vehicle details option. 
+
+2. Rider sees vehicle details for a driver's car. 
+
+Exceptions:  
+2. No car details for the driver. 
+
+2.1 No details are displayed. 
+
+Qualities: None
+
+Constraints: None
+
+Includes: None
+
+Extends: None
+
+Related Artifacts: US 01.09.01
+
+Notes: None
+
+Open Issues: None
+
+
+## **_US 1.10.01_** (added 2016-11-14)
+
+Title: SeeDriverRatings
+
+Actor(s): Rider
+
+Goal: Rider sees rating summary for  driver
+
+Trigger: Rider selects view ratings option on the specific driver's acceptance.
+
+Precondition: A request exists and a driver has accepted it
+
+Postcondition: Rider sees rating summary for a driver
+
+Basic Flow:  
+1. Rider selects view ratings option on a driver
+
+2. Rider sees rating summary for a driver that accepted the request
+
+Exceptions:  
+2. No ratings
+
+2.1 No ratings are displayed
+
+Qualities: None
+
+Constraints: None
+
+Includes: None
+
+Extends: None
+
+Related Artifacts: US 01.010.01
+
+Notes: None
+
+Open Issues: None
+
+
+## **_US 1.11.01_** (added 2016-11-14)
+
+Title: RateDriver
+
+Actor(s): Rider
+
+Goal: Rider rates driver for their service
+
+Trigger: Rider selects rate option on driver after request is completed
+
+Precondition: The rider's request has been fulfilled. 
+
+Postcondition: Rider has rated their experience with the driver
+
+Basic Flow:  
+1. Rider selects 'Rate' option
+
+2. Rider can select select rating on a scale of 1 - 5
+
+3. Rider selects save rating
+
+Exceptions:  
+1. Request not completed 
+
+1.1 No rate option available. 
+
+Qualities: None
+
+Constraints: None
+
+Includes: None
+
+Extends: None
+
+Related Artifacts: US 01.11.01
+
+Notes: None
+
+Open Issues: None
+
+
 
 ### Status
 
