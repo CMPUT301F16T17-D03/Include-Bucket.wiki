@@ -56,7 +56,7 @@ As a user, I want to edit the contact information in my profile.
 **_US 03.03.01_**
 As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
-**_US 03.04.01 _**(added 2016-11-14)
+**_US 03.04.01_** (added 2016-11-14)
 As a driver, in my profile I can provide details about the vehicle I drive.
 
 ## Searching
