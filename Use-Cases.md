@@ -547,7 +547,7 @@ Notes: None
 Open Issues: None
 
 
-**_UC 04.03.01_** (added 2016-11-14)
+## **_UC 04.03.01_** (added 2016-11-14)
 Title: FilterRequestByPrice
 
 Actor(s): Driver
@@ -591,7 +591,7 @@ Notes: None
 Open Issues: None
 
 
-**_UC 04.03.02_** (added 2016-11-14)
+## **_UC 04.03.02_** (added 2016-11-14)
 
 Title: FilterRequestByPricePerKM
 
@@ -635,7 +635,7 @@ Notes: None
 
 Open Issues: None
 
-**_UC 04.04.01_** (added 2016-11-14)
+## **_UC 04.04.01_** (added 2016-11-14)
 
 Title: SeeAddressOfRequest
 
@@ -676,7 +676,7 @@ Notes: None
 
 Open Issues: None
 
-**_UC 04.05.01 _**(added 2016-11-14)
+## **_UC 04.05.01 _**(added 2016-11-14)
 As a driver, I should be able to search by address or nearby an address.
 
 Title: SearchAddressOfRequest
