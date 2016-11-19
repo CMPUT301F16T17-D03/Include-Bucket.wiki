@@ -547,6 +547,180 @@ Notes: None
 Open Issues: None
 
 
+**_UC 04.03.01_** (added 2016-11-14)
+Title: FilterRequestByPrice
+
+Actor(s): Driver
+
+Goal: Filter requests by price. 
+
+Trigger: Driver selects browse and filter by price option
+
+Precondition: Driver knows target price.
+
+Postcondition: Driver sees requests filtered by price.
+
+Basic Flow:
+
+1. Driver sees activity with the option to filter open requests by price.
+
+2. Driver chooses ‘Filter by Price’ option.
+
+3. Driver selects their desired price range.
+
+4. Driver sees list of open requests filtered by price.
+
+Exceptions:
+
+i. Driver selects a range with no requests.
+
+ii. There are no open requests under the specified price range.
+
+Qualities: System obtains open requests and affiliating information in under 3 seconds.
+
+Constraints: Driver must select a valid price range.
+
+Includes: SeeStatus
+
+Extends: ViewOpenRequests
+
+Related Artifacts: US 04.03.01
+
+Notes: None
+
+Open Issues: None
+
+
+**_UC 04.03.02_** (added 2016-11-14)
+
+Title: FilterRequestByPricePerKM
+
+Actor(s): Driver
+
+Goal: Filter requests by price per KM. 
+
+Trigger: Driver selects browse and filter by price per KM option
+
+Precondition: Driver knows target price per KM.
+
+Postcondition: Driver sees requests filtered by price per KM.
+
+Basic Flow:
+
+1. Driver sees activity with the option to filter open requests by price per KM.
+
+2. Driver chooses ‘Filter by Price Per KM’ option.
+
+3. Driver selects their desired price per KM range.
+
+4. Driver sees list of open requests filtered by price per KM.
+
+Exceptions:
+
+i. Driver selects a range with no requests.
+
+ii. There are no open requests under the specified price per KM range.
+
+Qualities: System obtains open requests and affiliating information in under 3 seconds.
+
+Constraints: Driver must select a valid price range.
+
+Includes: SeeStatus
+
+Extends: ViewOpenRequests
+
+Related Artifacts: US 04.03.01
+
+Notes: None
+
+Open Issues: None
+
+**_UC 04.04.01_** (added 2016-11-14)
+
+Title: SeeAddressOfRequest
+
+Actor(s): Driver
+
+Goal: See the addresses of the requests.
+
+Trigger: Driver selects a request. 
+
+Precondition: A request exists
+
+Postcondition: Driver sees address of selects request.
+
+Basic Flow:
+
+1. Driver sees activity with the requests.
+
+2. Driver selects a request.
+
+3. Driver sees the address of the request. 
+
+
+Exceptions:
+
+None. 
+
+Qualities: System obtains open requests and affiliating information in under 3 seconds.
+
+Constraints: None
+
+Includes: SeeStatus
+
+Extends: ViewOpenRequests
+
+Related Artifacts: US 04.04.01
+
+Notes: None
+
+Open Issues: None
+
+**_UC 04.05.01 _**(added 2016-11-14)
+As a driver, I should be able to search by address or nearby an address.
+
+Title: SearchAddressOfRequest
+
+Actor(s): Driver
+
+Goal: Browse and search open requests by address.
+
+Trigger: Driver selects browse and search by address option.
+
+Precondition: Driver knows address.
+
+Postcondition: Driver sees open requests by address.
+
+Basic Flow:
+
+1. Driver sees activity with the option to view open requests by address.
+
+2. Driver chooses ‘Address’ option.
+
+3. Driver types in address in search text box.
+
+4. Driver sees list of open requests related to address.
+
+Exceptions:
+
+i. Driver spells address incorrectly.
+
+ii. There are no open requests under the specified address.
+
+Qualities: System obtains open requests and affiliating information in under 3 seconds.
+
+Constraints: Driver must spell the keyword (i.e. location, name of user of requested ride, etc.) correctly.
+
+Includes: SeeStatus
+
+Extends: ViewOpenRequests
+
+Related Artifacts: US 04.05.01
+
+Notes: None
+
+Open Issues: None
+
 
 ### Accepting
 
