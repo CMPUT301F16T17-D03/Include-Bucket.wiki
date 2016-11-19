@@ -277,8 +277,7 @@ Precondition: A request exists and a driver has accepted it
 Postcondition: Request is accepted and other acceptances are gone.
 
 Basic Flow:  
-1. Rider selects 'Accept'
-
+1. Rider selects 'Accept'.
 2. Request is updated and other acceptances disappear, if they exist.
 
 Exceptions:  
