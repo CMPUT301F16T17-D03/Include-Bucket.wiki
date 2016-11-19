@@ -457,7 +457,7 @@ Notes: Not all profile information may be shown, but relevant information to the
 
 Open Issues: None
 
-## **_US 03.04.01 _**(added 2016-11-14)
+## **_US 03.04.01_** (added 2016-11-14)
 As a driver, in my profile I can provide details about the vehicle I drive.
 
 Title: ProvideCarInfo
