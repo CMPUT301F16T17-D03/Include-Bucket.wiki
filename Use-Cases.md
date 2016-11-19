@@ -592,10 +592,12 @@ Precondition: User has a profile and is on view profile screen
 Postcondition: User profile has information about their car.
 
 Basic Flow:  
-1. User selects edit profile option  
-2. System shows edit profile screen
-3. User enters information about their car in the car information field and selects save option
-4. System saves car information for the user. 
+
+1. User selects edit profile option    
+2. System shows edit profile screen  
+3. User enters information about their car in the car information field and selects save option  
+4. System saves car information for the user.  
+
 
 Exceptions:  
 None. 
@@ -919,7 +921,7 @@ Open Issues: None
 
 
 
-## _**UC 05.01.02**_ THIS COULD PROBABLY BE TWO
+## _**UC 05.01.02**_ 
 
 Title: AcceptPayment
 
