@@ -15,13 +15,6 @@ Off-line - When the User is disconnected from a network and is unable to send No
 ----
 Licenses:
 
-Google Maps License:
-https://developers.google.com/maps/documentation/android-api/start
-
-https://developers.google.com/site-policies#attribution
-
-https://developers.google.com/maps/documentation/android-api/reference
-
 GSON License:
 https://github.com/google/gson/blob/master/LICENSE
 
