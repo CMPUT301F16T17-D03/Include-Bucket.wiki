@@ -81,20 +81,21 @@ _**US 01.04.01**_
 _As a rider, I want to cancel requests._
 (delete off list immediately)
 
-_**US 01.05.01**_  
-_As a rider, I want to be able to phone or email the driver who accepted a request._  
-- When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
-- For example, when the driver accepts the riders ride request, the rider will be able to view the driver contact information. To do this, the name, and contact information for the driver will be retrieved from elastic search and displayed to the user.
-
 _**US 10.02.01**_  
 _As a driver, I want to view start and end geo locations on a map for a request._  
 
+_**US 05.01.01**_  
+_As a driver, I want to accept a request I agree with [and accept that offered payment upon completion]._
+- Consequently, requests need to be accepted by drivers
+- The part in brackets is questionable; we require an algorithm that will calculate the price per distance in kilometers, of which we may need some sort of library to assist with calculating the distance between two locations in Google Maps https://developers.google.com/maps/documentation/android-api/utility/
+- Those calculations can be implemented later; the main idea is that every request has the opportunity of being accepted by an available driver. To start, we could hard code a distance (km).
+
+
+## Have done by November 24, 2016
 
 _**US 03.03.01**_  
 _As a user, I want to, when a username is presented for a thing, retrieve and show its contact information._
 - When a user creates an account, name and contact information should be entered; this same contact information will be used for retrieval/display.
-
-## Have done by November 24, 2016
 
 _**US 01.08.01**_  
 _As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously._
@@ -105,18 +106,16 @@ _As a rider, I want to confirm the completion of a request and enable payment._
 _**US 05.03.01**_  
 _As a driver, I want to see if my acceptance was accepted._  
 
+_**US 01.05.01**_  
+_As a rider, I want to be able to phone or email the driver who accepted a request._  
+- When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
+- For example, when the driver accepts the riders ride request, the rider will be able to view the driver contact information. To do this, the name, and contact information for the driver will be retrieved from elastic search and displayed to the user.
 
 _**US 04.01.01**_  
 _As a driver, I want to be able to search for open requests within a desired geographical radius_
 - Driver enters in desired coordinates and desired radius. App converts coordinates to text.
 - App searches through elastic search open requests for requests meeting the desired coordinates description and retrieves the requests. Requests are displayed to the driver in a list.
 - The driver can select a request in the list for more information.
-
-_**US 05.01.01**_  
-_As a driver, I want to accept a request I agree with [and accept that offered payment upon completion]._
-- Consequently, requests need to be accepted by drivers
-- The part in brackets is questionable; we require an algorithm that will calculate the price per distance in kilometers, of which we may need some sort of library to assist with calculating the distance between two locations in Google Maps https://developers.google.com/maps/documentation/android-api/utility/
-- Those calculations can be implemented later; the main idea is that every request has the opportunity of being accepted by an available driver. To start, we could hard code a distance (km).
 
 
 _**US 02.01.01**_  
