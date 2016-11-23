@@ -75,7 +75,7 @@ _As a rider, I want to cancel requests._
 
 # Deferred for Project Part 5
 
-## Have done by November 17, 2016
+## Have done by November 17, 2016 -- Done
 
 _**US 01.04.01**_  
 _As a rider, I want to cancel requests._
