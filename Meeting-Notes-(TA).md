@@ -11,6 +11,7 @@ browse by location (distance)
 filter by price/km and price
 ratings/car info
 screens (look better) darkula?
+update UML
 
 ## Meeting 5: November 17, 2016
 everyone present :+1: 
