@@ -1,3 +1,17 @@
+## Meeting 6: November 24, 2016
+everyone present :+1: 
+
+complete - Lane
+driving see pending- Lane
+accept own request 
+contact - Duncan
+notifications - Duncan
+offline
+browse by location (distance)
+filter by price/km and price
+ratings/car info
+screens (look better) darkula?
+
 ## Meeting 5: November 17, 2016
 everyone present :+1: 
 
