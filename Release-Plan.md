@@ -104,10 +104,16 @@ _As a rider, I want to confirm the completion of a request and enable payment._
 _**US 05.03.01**_  
 _As a driver, I want to see if my acceptance was accepted._  
 
-_**US 01.05.01**_  
-_As a rider, I want to be able to phone or email the driver who accepted a request._  
-- When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
-- For example, when the driver accepts the riders ride request, the rider will be able to view the driver contact information. To do this, the name, and contact information for the driver will be retrieved from elastic search and displayed to the user.
+_**US 02.01.01**_  
+_As a rider or driver, I want to see the status of a request that I am involved in._
+- User feedback: users should be able to see what happens when they ‘do something’
+- Successful apps are those with instant user feedback
+
+## Have done by November 28, 2016
+
+_**US 05.02.01**_  
+_As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations._  
+- User feedback:  the Driver should be able to see that accepted requests were successful  
 
 _**US 04.01.01**_  
 _As a driver, I want to be able to search for open requests within a desired geographical radius_
@@ -115,17 +121,10 @@ _As a driver, I want to be able to search for open requests within a desired geo
 - App searches through elastic search open requests for requests meeting the desired coordinates description and retrieves the requests. Requests are displayed to the driver in a list.
 - The driver can select a request in the list for more information.
 
-
-_**US 02.01.01**_  
-_As a rider or driver, I want to see the status of a request that I am involved in._
-- User feedback: users should be able to see what happens when they ‘do something’
-- Successful apps are those with instant user feedback
-
-_**US 05.02.01**_  
-_As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations._  
-- User feedback:  the Driver should be able to see that accepted requests were successful  
-
-## Have done by November 28, 2016
+_**US 01.05.01**_  
+_As a rider, I want to be able to phone or email the driver who accepted a request._  
+- When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
+- For example, when the driver accepts the riders ride request, the rider will be able to view the driver contact information. To do this, the name, and contact information for the driver will be retrieved from elastic search and displayed to the user.
 
 _**US 05.04.01**_  
 _As a driver, I want to be notified if my ride offer was accepted._
@@ -154,23 +153,23 @@ _**US 08.01.01**_
 _As a driver, I want to see requests that I already accepted while offline._
 
 
-US 1.09.01 (added 2016-11-14)
+_**US 1.09.01**_ (added 2016-11-14)
 As a rider, I should see a description of the driver's vehicle.
 
 
 
-US 03.04.01 (added 2016-11-14)
+_**US 03.04.01**_ (added 2016-11-14)
 
 As a driver, in my profile I can provide details about the vehicle I drive.
 
-US 04.03.01 (added 2016-11-14)
+_**US 04.03.01**_ (added 2016-11-14)
 As a driver, I should be able filter request searches by price per KM and price.
 
-US 04.04.01 (added 2016-11-14)
+_**US 04.04.01**_ (added 2016-11-14)
 
 As a driver, I should be able to see the addresses of the requests.
 
-US 04.05.01 (added 2016-11-14)
+_**US 04.05.01**_ (added 2016-11-14)
 
 As a driver, I should be able to search by address or nearby an address.
 
