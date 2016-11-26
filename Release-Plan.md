@@ -89,7 +89,7 @@ _As a driver, I want to accept a request I agree with [and accept that offered p
 - Consequently, requests need to be accepted by drivers
 
 
-## Have done by November 24, 2016
+## Have done by November 24, 2016 -- DONE
 
 _**US 03.03.01**_  
 _As a user, I want to, when a username is presented for a thing, retrieve and show its contact information._
@@ -109,6 +109,11 @@ _As a rider or driver, I want to see the status of a request that I am involved 
 - User feedback: users should be able to see what happens when they ‘do something’
 - Successful apps are those with instant user feedback
 
+_**US 01.05.01**_  
+_As a rider, I want to be able to phone or email the driver who accepted a request._  
+- When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
+- For example, when the driver accepts the riders ride request, the rider will be able to view the driver contact information. To do this, the name, and contact information for the driver will be retrieved from elastic search and displayed to the user.
+
 ## Have done by November 28, 2016
 
 _**US 05.02.01**_  
@@ -120,11 +125,6 @@ _As a driver, I want to be able to search for open requests within a desired geo
 - Driver enters in desired coordinates and desired radius. App converts coordinates to text.
 - App searches through elastic search open requests for requests meeting the desired coordinates description and retrieves the requests. Requests are displayed to the driver in a list.
 - The driver can select a request in the list for more information.
-
-_**US 01.05.01**_  
-_As a rider, I want to be able to phone or email the driver who accepted a request._  
-- When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
-- For example, when the driver accepts the riders ride request, the rider will be able to view the driver contact information. To do this, the name, and contact information for the driver will be retrieved from elastic search and displayed to the user.
 
 _**US 05.04.01**_  
 _As a driver, I want to be notified if my ride offer was accepted._
@@ -163,6 +163,7 @@ _**US 03.04.01**_ (added 2016-11-14)
 As a driver, in my profile I can provide details about the vehicle I drive.
 
 _**US 04.03.01**_ (added 2016-11-14)
+
 As a driver, I should be able filter request searches by price per KM and price.
 
 _**US 04.04.01**_ (added 2016-11-14)
