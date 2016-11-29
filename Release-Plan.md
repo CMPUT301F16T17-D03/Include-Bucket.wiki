@@ -89,7 +89,7 @@ _As a driver, I want to accept a request I agree with [and accept that offered p
 - Consequently, requests need to be accepted by drivers
 
 
-## Have done by November 24, 2016 -- DONE
+## Have done by November 24, 2016 -- Done
 
 _**US 03.03.01**_  
 _As a user, I want to, when a username is presented for a thing, retrieve and show its contact information._
@@ -126,16 +126,6 @@ _As a driver, I want to be able to search for open requests within a desired geo
 - App searches through elastic search open requests for requests meeting the desired coordinates description and retrieves the requests. Requests are displayed to the driver in a list.
 - The driver can select a request in the list for more information.
 
-_**US 05.04.01**_  
-_As a driver, I want to be notified if my ride offer was accepted._
-- Create a dialog box at the top of the display.
-- When ride offer is accepted, the driver can see at the top of the screen a change in ride status in the dialog box. The driver will see a message "ride offer accepted".
-
-_**US 01.03.01**_  
-_As a rider, I want to be notified if my request is accepted._   
-- Create a dialog box at the top of the screen. 
-- When ride offer is accepted, the rider can see at the top of the screen a change in ride status in the dialog box. The rider will see a message "ride offer accepted".
-- As in US 05.04.01
 
 _**US 08.03.01**_  
 _As a rider, I want to make requests that will be sent once I get connectivity again._  
@@ -156,15 +146,10 @@ _As a driver, I want to see requests that I already accepted while offline._
 _**US 1.09.01**_ (added 2016-11-14)
 As a rider, I should see a description of the driver's vehicle.
 
-
-
 _**US 03.04.01**_ (added 2016-11-14)
 
 As a driver, in my profile I can provide details about the vehicle I drive.
 
-_**US 04.03.01**_ (added 2016-11-14)
-
-As a driver, I should be able filter request searches by price per KM and price.
 
 _**US 04.04.01**_ (added 2016-11-14)
 
@@ -176,3 +161,29 @@ As a driver, I should be able to search by address or nearby an address.
 
 
 
+# Deferred to Part 6
+
+_**US 1.10.01**_ (added 2016-11-14)
+
+As a rider, I want to see some summary rating of the drivers who accepted my offers.
+
+
+_**US 1.11.01**_ (added 2016-11-14)
+
+As a rider, I want to rate a driver for his/her service (1-5).
+
+
+_**US 04.03.01**_ (added 2016-11-14)
+
+As a driver, I should be able filter request searches by price per KM and price.
+
+_**US 05.04.01**_  
+_As a driver, I want to be notified if my ride offer was accepted._
+- Create a dialog box at the top of the display.
+- When ride offer is accepted, the driver can see at the top of the screen a change in ride status in the dialog box. The driver will see a message "ride offer accepted".
+
+_**US 01.03.01**_  
+_As a rider, I want to be notified if my request is accepted._   
+- Create a dialog box at the top of the screen. 
+- When ride offer is accepted, the rider can see at the top of the screen a change in ride status in the dialog box. The rider will see a message "ride offer accepted".
+- As in US 05.04.01
