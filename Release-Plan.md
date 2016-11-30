@@ -114,7 +114,7 @@ _As a rider, I want to be able to phone or email the driver who accepted a reque
 - When a user creates an account, name and contact information should be entered; this same contact information will be used to provide riders the contact information they need.
 - For example, when the driver accepts the riders ride request, the rider will be able to view the driver contact information. To do this, the name, and contact information for the driver will be retrieved from elastic search and displayed to the user.
 
-## Have done by November 28, 2016
+## Have done by November 28, 2016 -- Done
 
 _**US 05.02.01**_  
 _As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations._  
